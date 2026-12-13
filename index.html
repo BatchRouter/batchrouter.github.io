@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wiz tools | Free, open-source file tools for Windows, macOS and Linux</title>
+<meta name="description" content="Fast, free and open-source file tools: CopyWiz copies and verifies files, ZipWiz makes small archives, SearchWiz finds files by name and SpaceWiz shows disk usage.">
+<link rel="canonical" href="https://batchrouter.github.io/">
+<link rel="icon" type="image/png" href="/StartWiz/assets/startwiz-mark.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wiz tools | Free, open-source file tools">
+<meta property="og:description" content="Copy, archive, search and size up files on Windows, macOS and Linux. Fast, verified and open source.">
+<meta property="og:url" content="https://batchrouter.github.io/">
+<meta property="og:image" content="https://batchrouter.github.io/StartWiz/assets/social-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Wiz tools",
+  "description": "Free, open-source file tools for Windows, macOS and Linux.",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "item": {"@type": "SoftwareApplication", "name": "CopyWiz", "url": "https://batchrouter.github.io/CopyWiz/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}},
+    {"@type": "ListItem", "position": 2, "item": {"@type": "SoftwareApplication", "name": "ZipWiz", "url": "https://batchrouter.github.io/ZipWiz/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}},
+    {"@type": "ListItem", "position": 3, "item": {"@type": "SoftwareApplication", "name": "SearchWiz", "url": "https://batchrouter.github.io/SearchWiz/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}},
+    {"@type": "ListItem", "position": 4, "item": {"@type": "SoftwareApplication", "name": "SpaceWiz", "url": "https://batchrouter.github.io/SpaceWiz/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}},
+    {"@type": "ListItem", "position": 5, "item": {"@type": "SoftwareApplication", "name": "McpWiz", "url": "https://batchrouter.github.io/McpWiz/", "applicationCategory": "DeveloperApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}
+  ]
+}
+</script>
+<style>
+  :root { color-scheme: dark; --bg: #121411; --card: #1c1f1a; --line: #383a30; --text: #f2f0e6; --muted: #c4c1ae; --accent: #f7d56f; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  a { color: inherit; }
+  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 clamp(1.1rem, 4vw, 3rem); }
+  header { padding: 4.5rem 0 2.5rem; }
+  h1 { font-size: clamp(2.1rem, 5vw, 3.4rem); line-height: 1.1; margin: 0 0 1rem; letter-spacing: -0.02em; }
+  .lead { color: var(--muted); font-size: 1.2rem; max-width: 44rem; margin: 0 0 1.75rem; }
+  .button { display: inline-block; background: var(--accent); color: #1b1a12; font-weight: 650; text-decoration: none; padding: 0.7rem 1.2rem; border-radius: 0.6rem; }
+  .button:focus-visible, .card:focus-within { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1rem; padding: 1rem 0 3rem; list-style: none; margin: 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 0.9rem; padding: 1.4rem 1.4rem 1.2rem; display: flex; flex-direction: column; }
+  .card h2 { font-size: 1.3rem; margin: 0 0 0.35rem; }
+  .card h2 a { text-decoration: none; }
+  .card h2 a:hover { color: var(--accent); }
+  .card p { margin: 0 0 1rem; color: var(--muted); }
+  .card .proof { font-size: 0.93rem; color: var(--text); }
+  .card .links { margin-top: auto; font-size: 0.93rem; display: flex; gap: 1rem; }
+  .card .links a { color: var(--accent); }
+  footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.93rem; padding: 1.5rem 0 3rem; }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>Fast, free file tools for every desktop</h1>
+  <p class="lead">The Wiz tools copy, archive, find and measure files on Windows, macOS and Linux. Each is open source under Apache-2.0, ships as a native app or command-line tool, and publishes how it was measured.</p>
+  <a class="button" href="/StartWiz/">Download the Wiz tools</a>
+</header>
+<main class="wrap">
+  <ul class="grid">
+    <li class="card">
+      <h2><a href="/CopyWiz/">CopyWiz</a></h2>
+      <p>A fast file copier that checks every file it copies. A free alternative to robocopy, rsync and cp.</p>
+      <p class="proof">Finished first in every source-tree race on six CI runners, and copied to a NAS up to 7 times faster than cp on Linux.</p>
+      <div class="links"><a href="/CopyWiz/">Website</a><a href="/CopyWiz/research.html">Benchmarks</a><a href="https://github.com/BatchRouter/CopyWiz">GitHub</a></div>
+    </li>
+    <li class="card">
+      <h2><a href="/ZipWiz/">ZipWiz</a></h2>
+      <p>A free archive manager and command-line tool. Browse and extract common archives, or pack and test small, verified .zwz archives. A 7-Zip and WinRAR alternative.</p>
+      <p class="proof">Maximum produced the smallest archives in our tests, 1.7–4.3% smaller than the best 7-Zip setting.</p>
+      <div class="links"><a href="/ZipWiz/">Website</a><a href="/ZipWiz/research/">Benchmarks</a><a href="https://github.com/BatchRouter/ZipWiz">GitHub</a></div>
+    </li>
+    <li class="card">
+      <h2><a href="/SearchWiz/">SearchWiz</a></h2>
+      <p>Find files and folders by name from a local index, in a desktop app or with the <code>srw</code> command. A free, cross-platform alternative to Everything.</p>
+      <div class="links"><a href="/SearchWiz/">Website</a><a href="https://github.com/BatchRouter/SearchWiz">GitHub</a></div>
+    </li>
+    <li class="card">
+      <h2><a href="/SpaceWiz/">SpaceWiz</a></h2>
+      <p>A visual disk space analyzer. A treemap shows what fills your drive, and cleanup candidates are listed for you to review.</p>
+      <div class="links"><a href="/SpaceWiz/">Website</a><a href="https://github.com/BatchRouter/SpaceWiz">GitHub</a></div>
+    </li>
+    <li class="card">
+      <h2><a href="/McpWiz/">McpWiz</a></h2>
+      <p>A local MCP server that gives AI assistants file search, disk usage, verified copying and archiving, limited to a folder you choose.</p>
+      <div class="links"><a href="/McpWiz/">Website</a><a href="https://github.com/BatchRouter/McpWiz">GitHub</a></div>
+    </li>
+    <li class="card">
+      <h2><a href="/CoreWiz/">CoreWiz</a></h2>
+      <p>The shared Rust crates, developer guides and reproducible research behind the Wiz tools.</p>
+      <div class="links"><a href="/CoreWiz/">Website</a><a href="https://github.com/BatchRouter/CoreWiz">GitHub</a></div>
+    </li>
+  </ul>
+</main>
+<footer class="wrap">
+  <p>The Wiz tools are open source and made by BatchRouter. <a href="https://github.com/BatchRouter">All repositories on GitHub</a></p>
+</footer>
+</body>
+</html>
