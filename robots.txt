@@ -16,3 +16,4 @@ Sitemap: https://batchrouter.github.io/McpWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/StartWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/DocWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/CoreWiz/sitemap.xml
+Sitemap: https://batchrouter.github.io/DesignWiz/sitemap.xml

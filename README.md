@@ -18,6 +18,7 @@ The [Wiz tools homepage](https://batchrouter.github.io/) helps visitors choose a
 | [StartWiz](https://batchrouter.github.io/StartWiz/) | Choose your operating system and get installers, portable packages and SHA-256 checksums. | [GitHub](https://github.com/BatchRouter/StartWiz) |
 | [DocWiz](https://batchrouter.github.io/DocWiz/) | Find command examples, installation guides and troubleshooting for the Wiz tools. | [GitHub](https://github.com/BatchRouter/DocWiz) |
 | [CoreWiz](https://batchrouter.github.io/CoreWiz/) | Set up the developer workspace, find shared Rust crates and explore reproducible research. | [GitHub](https://github.com/BatchRouter/CoreWiz) |
+| [DesignWiz](https://batchrouter.github.io/DesignWiz/) | Try the Wiz palettes, controls and searchable settings. Reuse the shared stylesheet. | [GitHub](https://github.com/BatchRouter/DesignWiz) |
 
 ## Preview the homepage
 
