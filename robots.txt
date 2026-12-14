@@ -2,10 +2,17 @@ User-agent: *
 Allow: /
 
 Sitemap: https://batchrouter.github.io/sitemap.xml
+Sitemap: https://batchrouter.github.io/SearchWiz/sitemap.xml
+Sitemap: https://batchrouter.github.io/GrepWiz/sitemap.xml
+Sitemap: https://batchrouter.github.io/WatchWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/CopyWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/ZipWiz/sitemap.xml
-Sitemap: https://batchrouter.github.io/SearchWiz/sitemap.xml
+Sitemap: https://batchrouter.github.io/HashWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/SpaceWiz/sitemap.xml
+Sitemap: https://batchrouter.github.io/DiskWiz/sitemap.xml
+Sitemap: https://batchrouter.github.io/BenchWiz/sitemap.xml
+Sitemap: https://batchrouter.github.io/ApiWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/McpWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/StartWiz/sitemap.xml
+Sitemap: https://batchrouter.github.io/DocWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/CoreWiz/sitemap.xml

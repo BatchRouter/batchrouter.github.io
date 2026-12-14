@@ -1,4 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://batchrouter.github.io/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://batchrouter.github.io/</loc></url>
+  <url><loc>https://batchrouter.github.io/SearchWiz/</loc></url>
+  <url><loc>https://batchrouter.github.io/GrepWiz/</loc></url>
+  <url><loc>https://batchrouter.github.io/WatchWiz/</loc></url>
+  <url><loc>https://batchrouter.github.io/CopyWiz/</loc></url>
+  <url><loc>https://batchrouter.github.io/ZipWiz/</loc></url>
+  <url><loc>https://batchrouter.github.io/HashWiz/</loc></url>
+  <url><loc>https://batchrouter.github.io/SpaceWiz/</loc></url>
+  <url><loc>https://batchrouter.github.io/DiskWiz/</loc></url>
+  <url><loc>https://batchrouter.github.io/BenchWiz/</loc></url>
+  <url><loc>https://batchrouter.github.io/ApiWiz/</loc></url>
+  <url><loc>https://batchrouter.github.io/McpWiz/</loc></url>
+  <url><loc>https://batchrouter.github.io/StartWiz/</loc></url>
+  <url><loc>https://batchrouter.github.io/DocWiz/</loc></url>
+  <url><loc>https://batchrouter.github.io/CoreWiz/</loc></url>
 </urlset>
