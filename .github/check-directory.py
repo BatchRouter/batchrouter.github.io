@@ -48,6 +48,15 @@ def check():
     page.feed((ROOT / "index.html").read_text(encoding="utf-8"))
     page.close()
     assert page.canonicals == [HOME], "Check the homepage canonical URL"
+    installers = {
+        "StartWiz", "ApiWiz", "BenchWiz", "CopyWiz", "DiskWiz", "FileWiz",
+        "GrepWiz", "HashWiz", "KeyWiz", "McpWiz", "SearchWiz", "ShellWiz",
+        "SpaceWiz", "WatchWiz", "ZipWiz",
+    }
+    setup = "https://github.com/BatchRouter/StartWiz/releases/latest/download/"
+    expected = {f"{setup}{name}-Setup.ewz" for name in installers}
+    actual = {link for link in page.links if link.endswith(".ewz")}
+    assert actual == expected, f"Check installer links: {actual ^ expected}"
     for link in page.links:
         if link.startswith("./"):
             target = (ROOT / link).resolve()

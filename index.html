@@ -51,7 +51,7 @@
       },
       "mainEntity": {
         "@type": "ItemList",
-        "numberOfItems": 18,
+        "numberOfItems": 19,
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -160,6 +160,12 @@
             "position": 18,
             "name": "DesignWiz",
             "url": "https://batchrouter.github.io/DesignWiz/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 19,
+            "name": "ExeWiz",
+            "url": "https://batchrouter.github.io/ExeWiz/"
           }
         ]
       }
@@ -194,9 +200,18 @@
         <div>
           <h1 id="page-title">Free tools for files, storage and APIs</h1>
           <p class="lead">Find a file, check a backup, inspect a drive or test an API. Choose an open-source tool for Windows, macOS or Linux. Windows desktop previews are listed separately.</p>
-          <div class="actions">
-            <a class="button button-primary" href="/StartWiz/#terminal">Get the Wiz tools</a>
-            <a class="button" href="/DocWiz/">Read the guides</a>
+          <div class="install-choice">
+            <div class="actions">
+              <a class="button button-primary" href="https://github.com/BatchRouter/StartWiz/releases/latest/download/StartWiz-Setup.ewz">Download StartWiz .ewz</a>
+              <a class="button" href="/StartWiz/#downloads">Browse native packages</a>
+            </div>
+            <p class="install-note">The online installers require <a href="https://github.com/BatchRouter/ExeWiz">ExeWiz</a>. StartWiz opens a desktop picker for Windows, Linux and macOS (x64 and ARM64) to review and confirm compatible installs. Use a native download if you prefer.</p>
+            <div class="install-links">
+              <a href="https://github.com/BatchRouter/StartWiz/releases/latest/download/SHA256SUMS">StartWiz SHA-256 checksums</a>
+              <a href="/StartWiz/#terminal">Terminal installer</a>
+              <a href="/DocWiz/exewiz/#install">Get ExeWiz</a>
+              <a href="/DocWiz/">Read the guides</a>
+            </div>
           </div>
         </div>
         <nav class="task-nav" aria-labelledby="browse-title">
@@ -218,17 +233,17 @@
           <li>
             <h3><a href="/SearchWiz/"><img src="./assets/searchwiz.svg" width="36" height="36" alt="">SearchWiz</a></h3>
             <p>Find files and folders by name from an index on your computer. Search from the desktop or with the srw command.</p>
-            <p class="more"><a href="/DocWiz/searchwiz/" aria-label="SearchWiz guide">Guide</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/StartWiz/releases/latest/download/SearchWiz-Setup.ewz" aria-label="Download SearchWiz online installer (.ewz)">Download .ewz</a> <a href="/DocWiz/searchwiz/" aria-label="SearchWiz guide">Guide</a></p>
           </li>
           <li>
             <h3><a href="/GrepWiz/"><img src="./assets/grepwiz.svg" width="36" height="36" alt="">GrepWiz</a></h3>
             <p>Search text inside files, folders or streams. View surrounding lines, emit JSON and preview replacements.</p>
-            <p class="more"><a href="/DocWiz/grepwiz/" aria-label="GrepWiz guide">Guide</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/StartWiz/releases/latest/download/GrepWiz-Setup.ewz" aria-label="Download GrepWiz online installer (.ewz)">Download .ewz</a> <a href="/DocWiz/grepwiz/" aria-label="GrepWiz guide">Guide</a></p>
           </li>
           <li>
             <h3><a href="/WatchWiz/"><img src="./assets/watchwiz.svg" width="36" height="36" alt="">WatchWiz</a></h3>
             <p>Watch for file creates, edits, renames and removals. Filter events or stream them as JSON Lines.</p>
-            <p class="more"><a href="/DocWiz/watchwiz/" aria-label="WatchWiz guide">Guide</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/StartWiz/releases/latest/download/WatchWiz-Setup.ewz" aria-label="Download WatchWiz online installer (.ewz)">Download .ewz</a> <a href="/DocWiz/watchwiz/" aria-label="WatchWiz guide">Guide</a></p>
           </li>
         </ul>
       </section>
@@ -238,17 +253,17 @@
           <li>
             <h3><a href="/CopyWiz/"><img src="./assets/copywiz.svg" width="36" height="36" alt="">CopyWiz</a></h3>
             <p>Copy files and directory trees. Verify transferred bytes and see which file metadata the destination could preserve.</p>
-            <p class="more"><a href="/DocWiz/copywiz/" aria-label="CopyWiz guide">Guide</a> <a href="/CopyWiz/research.html" aria-label="CopyWiz research">Research</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/StartWiz/releases/latest/download/CopyWiz-Setup.ewz" aria-label="Download CopyWiz online installer (.ewz)">Download .ewz</a> <a href="/DocWiz/copywiz/" aria-label="CopyWiz guide">Guide</a> <a href="/CopyWiz/research.html" aria-label="CopyWiz research">Research</a></p>
           </li>
           <li>
             <h3><a href="/ZipWiz/"><img src="./assets/zipwiz.svg" width="36" height="36" alt="">ZipWiz</a></h3>
             <p>Browse and extract common archives. Create and verify .zwz archives from the desktop or command line.</p>
-            <p class="more"><a href="/DocWiz/zipwiz/" aria-label="ZipWiz guide">Guide</a> <a href="/ZipWiz/research/" aria-label="ZipWiz research">Research</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/StartWiz/releases/latest/download/ZipWiz-Setup.ewz" aria-label="Download ZipWiz online installer (.ewz)">Download .ewz</a> <a href="/DocWiz/zipwiz/" aria-label="ZipWiz guide">Guide</a> <a href="/ZipWiz/research/" aria-label="ZipWiz research">Research</a></p>
           </li>
           <li>
             <h3><a href="/HashWiz/"><img src="./assets/hashwiz.svg" width="36" height="36" alt="">HashWiz</a></h3>
             <p>Create BLAKE3 or SHA-256 manifests, verify copies against them and find byte-identical duplicates.</p>
-            <p class="more"><a href="/DocWiz/hashwiz/" aria-label="HashWiz guide">Guide</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/StartWiz/releases/latest/download/HashWiz-Setup.ewz" aria-label="Download HashWiz online installer (.ewz)">Download .ewz</a> <a href="/DocWiz/hashwiz/" aria-label="HashWiz guide">Guide</a></p>
           </li>
         </ul>
       </section>
@@ -258,17 +273,17 @@
           <li>
             <h3><a href="/SpaceWiz/"><img src="./assets/spacewiz.svg" width="36" height="36" alt="">SpaceWiz</a></h3>
             <p>See what fills a drive in an interactive treemap. Review large files and folders before deciding what to remove.</p>
-            <p class="more"><a href="/DocWiz/spacewiz/" aria-label="SpaceWiz guide">Guide</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/StartWiz/releases/latest/download/SpaceWiz-Setup.ewz" aria-label="Download SpaceWiz online installer (.ewz)">Download .ewz</a> <a href="/DocWiz/spacewiz/" aria-label="SpaceWiz guide">Guide</a></p>
           </li>
           <li>
             <h3><a href="/DiskWiz/"><img src="./assets/diskwiz.svg" width="36" height="36" alt="">DiskWiz</a></h3>
             <p>Inspect drives and partition layouts. Plan partition changes and write a new GPT disk image for a test workflow.</p>
-            <p class="more"><a href="/DocWiz/diskwiz/" aria-label="DiskWiz guide">Guide</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/StartWiz/releases/latest/download/DiskWiz-Setup.ewz" aria-label="Download DiskWiz online installer (.ewz)">Download .ewz</a> <a href="/DocWiz/diskwiz/" aria-label="DiskWiz guide">Guide</a></p>
           </li>
           <li>
             <h3><a href="/BenchWiz/"><img src="./assets/benchwiz.svg" width="36" height="36" alt="">BenchWiz</a></h3>
             <p>Compare repeated command runs and measure temporary-file I/O. Export timings and all raw samples.</p>
-            <p class="more"><a href="/DocWiz/benchwiz/" aria-label="BenchWiz guide">Guide</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/StartWiz/releases/latest/download/BenchWiz-Setup.ewz" aria-label="Download BenchWiz online installer (.ewz)">Download .ewz</a> <a href="/DocWiz/benchwiz/" aria-label="BenchWiz guide">Guide</a></p>
           </li>
         </ul>
       </section>
@@ -278,32 +293,32 @@
           <li>
             <h3><a href="/ApiWiz/"><img src="./assets/apiwiz.svg" width="36" height="36" alt="">ApiWiz</a></h3>
             <p>Build and send HTTP requests. Organize collections and inspect the response status, headers and body.</p>
-            <p class="more"><a href="/DocWiz/apiwiz/" aria-label="ApiWiz guide">Guide</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/StartWiz/releases/latest/download/ApiWiz-Setup.ewz" aria-label="Download ApiWiz online installer (.ewz)">Download .ewz</a> <a href="/DocWiz/apiwiz/" aria-label="ApiWiz guide">Guide</a></p>
           </li>
           <li>
             <h3><a href="/McpWiz/"><img src="./assets/mcpwiz.svg" width="36" height="36" alt="">McpWiz</a></h3>
             <p>Give an AI client read-only access to a workspace. Search text, compare folders, hash files and look up any Wiz guide.</p>
-            <p class="more"><a href="/DocWiz/mcpwiz/" aria-label="McpWiz guide">Guide</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/StartWiz/releases/latest/download/McpWiz-Setup.ewz" aria-label="Download McpWiz online installer (.ewz)">Download .ewz</a> <a href="/DocWiz/mcpwiz/" aria-label="McpWiz guide">Guide</a></p>
           </li>
         </ul>
       </section>
       <section class="group" id="desktop" aria-labelledby="desktop-title">
-        <h2 id="desktop-title">Windows 11 desktop previews</h2>
+        <h2 id="desktop-title">Windows 11 x64 desktop previews</h2>
         <ul class="cards" role="list">
           <li>
             <h3><a href="/ShellWiz/"><img src="./assets/shellwiz.svg" width="36" height="36" alt="">ShellWiz</a></h3>
             <p>Personalize the taskbar, switch layouts and snap windows.</p>
-            <p class="more"><a href="/DocWiz/shellwiz/" aria-label="ShellWiz guide">Guide</a> <a href="https://github.com/BatchRouter/ShellWiz" aria-label="Source for ShellWiz">Source</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/StartWiz/releases/latest/download/ShellWiz-Setup.ewz" aria-label="Download ShellWiz online installer (.ewz)">Download .ewz</a> <a href="/DocWiz/shellwiz/" aria-label="ShellWiz guide">Guide</a> <a href="https://github.com/BatchRouter/ShellWiz" aria-label="Source for ShellWiz">Source</a></p>
           </li>
           <li>
             <h3><a href="/FileWiz/"><img src="./assets/filewiz.svg" width="36" height="36" alt="">FileWiz</a></h3>
             <p>Keep folders in tabs and preview files as you browse.</p>
-            <p class="more"><a href="/DocWiz/filewiz/" aria-label="FileWiz guide">Guide</a> <a href="https://github.com/BatchRouter/FileWiz" aria-label="Source for FileWiz">Source</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/StartWiz/releases/latest/download/FileWiz-Setup.ewz" aria-label="Download FileWiz online installer (.ewz)">Download .ewz</a> <a href="/DocWiz/filewiz/" aria-label="FileWiz guide">Guide</a> <a href="https://github.com/BatchRouter/FileWiz" aria-label="Source for FileWiz">Source</a></p>
           </li>
           <li>
             <h3><a href="/KeyWiz/"><img src="./assets/keywiz.svg" width="36" height="36" alt="">KeyWiz</a></h3>
             <p>Assign shortcuts to ShellWiz actions and check for conflicts.</p>
-            <p class="more"><a href="/DocWiz/keywiz/" aria-label="KeyWiz guide">Guide</a> <a href="https://github.com/BatchRouter/KeyWiz" aria-label="Source for KeyWiz">Source</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/StartWiz/releases/latest/download/KeyWiz-Setup.ewz" aria-label="Download KeyWiz online installer (.ewz)">Download .ewz</a> <a href="/DocWiz/keywiz/" aria-label="KeyWiz guide">Guide</a> <a href="https://github.com/BatchRouter/KeyWiz" aria-label="Source for KeyWiz">Source</a></p>
           </li>
         </ul>
       </section>
@@ -312,12 +327,12 @@
         <ul class="cards" role="list">
           <li>
             <h3><a href="/StartWiz/"><img src="./assets/startwiz.svg" width="36" height="36" alt="">StartWiz</a></h3>
-            <p>Pick one or more apps in the terminal installer, or download individual packages and SHA-256 checksums.</p>
+            <p>Choose compatible apps in the StartWiz desktop picker, run the terminal installer or download individual packages.</p>
             <p class="more"><a href="/DocWiz/startwiz/" aria-label="StartWiz guide">Guide</a> <a href="https://github.com/BatchRouter/StartWiz" aria-label="Source for StartWiz">Source</a></p>
           </li>
           <li>
             <h3><a href="/DocWiz/"><img src="./assets/docwiz.svg" width="36" height="36" alt="">DocWiz</a></h3>
-            <p>Search the 18 Wiz manuals for install commands, examples and troubleshooting. Download the guides for offline use.</p>
+            <p>Search the Wiz manuals for install commands, examples and troubleshooting. Download the guides for offline use.</p>
             <p class="more"><a href="/DocWiz/docwiz/" aria-label="DocWiz guide">Guide</a> <a href="https://github.com/BatchRouter/DocWiz" aria-label="Source for DocWiz">Source</a></p>
           </li>
           <li>
@@ -329,6 +344,11 @@
             <h3><a href="/DesignWiz/"><img src="./assets/designwiz.svg" width="36" height="36" alt="">DesignWiz</a></h3>
             <p>Try the Wiz color palettes, form controls and searchable settings. Use the same styles in your own projects.</p>
             <p class="more"><a href="/DocWiz/designwiz/" aria-label="DesignWiz guide">Guide</a> <a href="https://github.com/BatchRouter/DesignWiz" aria-label="Source for DesignWiz">Source</a></p>
+          </li>
+          <li>
+            <h3><a href="/ExeWiz/"><img src="./assets/exewiz.svg" width="36" height="36" alt="">ExeWiz</a></h3>
+            <p>Open Wiz online installers, or create and inspect portable app packages with a native launcher and command-line tools. Developer preview 0.4.1.</p>
+            <p class="more"><a href="/DocWiz/exewiz/#install" aria-label="Download native ExeWiz launcher kits">Launcher kits</a> <a href="/DocWiz/exewiz/" aria-label="ExeWiz guide">Guide</a></p>
           </li>
         </ul>
       </section>

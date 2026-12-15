@@ -20,3 +20,4 @@ Sitemap: https://batchrouter.github.io/DesignWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/ShellWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/FileWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/KeyWiz/sitemap.xml
+Sitemap: https://batchrouter.github.io/ExeWiz/sitemap.xml

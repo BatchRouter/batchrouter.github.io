@@ -55,6 +55,9 @@ h3 { font-size: 1.15rem; letter-spacing: -.01em; }
 }
 .button:hover { border-color: var(--accent); text-decoration: underline; }
 .button-primary { border-color: transparent; background: var(--accent); color: var(--ink); }
+.install-note { max-width: 53ch; margin: .75rem 0 0; color: var(--muted); }
+.install-links { display: flex; flex-wrap: wrap; gap: 0 1rem; margin-top: .2rem; }
+.install-links a { display: inline-flex; align-items: center; min-height: 2.75rem; }
 .task-nav {
   min-width: 0;
   border: 1px solid var(--line);
