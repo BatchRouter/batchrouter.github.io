@@ -33,3 +33,10 @@ The root `sitemap.xml` lists the canonical homepage and the fourteen product hom
 The homepage uses the shared consent interface and loader from [CoreWiz](https://github.com/BatchRouter/CoreWiz/tree/main/presentation/analytics). Analytics runs only on the public homepage after acceptance. [Privacy notice](https://batchrouter.github.io/DocWiz/privacy/)
 
 The bundled Inter font is licensed under the [SIL Open Font License 1.1](assets/Inter-LICENSE.txt).
+
+
+## Contributing and license
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) to report a problem or update the directory. Report security issues through [SECURITY.md](SECURITY.md).
+
+The original directory source and documentation are licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for attribution. Third-party assets retain their own licenses.
