@@ -33,13 +33,20 @@ Open [the local homepage](http://127.0.0.1:8000/).
 | [BenchWiz](https://batchrouter.github.io/BenchWiz/) | Compare repeated command runs and measure temporary-file I/O. Export timings and all raw samples. | [Guide](https://batchrouter.github.io/DocWiz/benchwiz/) · [GitHub](https://github.com/BatchRouter/BenchWiz) |
 | [ApiWiz](https://batchrouter.github.io/ApiWiz/) | Build and send HTTP requests. Organize collections and inspect the response status, headers and body. | [Guide](https://batchrouter.github.io/DocWiz/apiwiz/) · [GitHub](https://github.com/BatchRouter/ApiWiz) |
 | [McpWiz](https://batchrouter.github.io/McpWiz/) | Give an AI client read-only access to a workspace. Search text, compare folders, hash files and look up any Wiz guide. | [Guide](https://batchrouter.github.io/DocWiz/mcpwiz/) · [GitHub](https://github.com/BatchRouter/McpWiz) |
-| [StartWiz](https://batchrouter.github.io/StartWiz/) | Pick one or more apps in the terminal installer, or download individual packages and SHA-256 checksums. | [Guide](https://batchrouter.github.io/DocWiz/startwiz/) · [GitHub](https://github.com/BatchRouter/StartWiz) |
-| [DocWiz](https://batchrouter.github.io/DocWiz/) | Search the 18 Wiz manuals for install commands, examples and troubleshooting. Download the guides for offline use. | [Guide](https://batchrouter.github.io/DocWiz/docwiz/) · [GitHub](https://github.com/BatchRouter/DocWiz) |
+| [StartWiz](https://batchrouter.github.io/StartWiz/) | Choose compatible apps in the StartWiz desktop picker, run the terminal installer or download individual packages. | [Guide](https://batchrouter.github.io/DocWiz/startwiz/) · [GitHub](https://github.com/BatchRouter/StartWiz) |
+| [DocWiz](https://batchrouter.github.io/DocWiz/) | Search the Wiz manuals for install commands, examples and troubleshooting. Download the guides for offline use. | [Guide](https://batchrouter.github.io/DocWiz/docwiz/) · [GitHub](https://github.com/BatchRouter/DocWiz) |
 | [CoreWiz](https://batchrouter.github.io/CoreWiz/) | Set up the developer workspace, find shared Rust crates and explore reproducible research. | [Guide](https://batchrouter.github.io/DocWiz/corewiz/) · [GitHub](https://github.com/BatchRouter/CoreWiz) |
 | [DesignWiz](https://batchrouter.github.io/DesignWiz/) | Try the Wiz palettes, controls and searchable settings. Reuse the shared stylesheet. | [Guide](https://batchrouter.github.io/DocWiz/designwiz/) · [GitHub](https://github.com/BatchRouter/DesignWiz) |
 | [ShellWiz](https://batchrouter.github.io/ShellWiz/) | Customize the Windows taskbar, Start launcher and compatible Wiz app colors. | [Guide](https://batchrouter.github.io/DocWiz/shellwiz/) · [GitHub](https://github.com/BatchRouter/ShellWiz) |
 | [FileWiz](https://batchrouter.github.io/FileWiz/) | Browse folders in tabs and preview files in a native Windows app. | [Guide](https://batchrouter.github.io/DocWiz/filewiz/) · [GitHub](https://github.com/BatchRouter/FileWiz) |
 | [KeyWiz](https://batchrouter.github.io/KeyWiz/) | Choose keyboard shortcuts for ShellWiz actions. | [Guide](https://batchrouter.github.io/DocWiz/keywiz/) · [GitHub](https://github.com/BatchRouter/KeyWiz) |
+| [ExeWiz](https://batchrouter.github.io/ExeWiz/) | Open Wiz online installers or build portable app packages. Start with a native launcher kit for the 0.4.0 developer preview. | [Guide](https://batchrouter.github.io/DocWiz/exewiz/) · [GitHub](https://github.com/BatchRouter/ExeWiz) |
+
+## Install the Wiz tools
+
+Download [StartWiz .ewz](https://github.com/BatchRouter/StartWiz/releases/latest/download/StartWiz-Setup.ewz) and check it against the release's [SHA-256 manifest](https://github.com/BatchRouter/StartWiz/releases/latest/download/SHA256SUMS). Open the online installer with [ExeWiz](https://github.com/BatchRouter/ExeWiz), then choose compatible tools and confirm in the StartWiz desktop picker. The picker targets Windows, Linux and macOS on x64 and ARM64. The ExeWiz preview is available for Windows and Linux x64. On macOS or ARM64, use the native downloads.
+
+When you open a tool's `.ewz` file from the directory, StartWiz opens with that tool selected on supported systems. ShellWiz, FileWiz and KeyWiz are Windows 11 x64 previews. The [StartWiz portal](https://batchrouter.github.io/StartWiz/#downloads) also lists native packages and checksums by platform.
 
 ## Search and sitemap files
 
