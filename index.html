@@ -51,7 +51,7 @@
       },
       "mainEntity": {
         "@type": "ItemList",
-        "numberOfItems": 15,
+        "numberOfItems": 18,
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -122,24 +122,42 @@
           {
             "@type": "ListItem",
             "position": 12,
+            "name": "ShellWiz",
+            "url": "https://batchrouter.github.io/ShellWiz/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "FileWiz",
+            "url": "https://batchrouter.github.io/FileWiz/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "name": "KeyWiz",
+            "url": "https://batchrouter.github.io/KeyWiz/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
             "name": "StartWiz",
             "url": "https://batchrouter.github.io/StartWiz/"
           },
           {
             "@type": "ListItem",
-            "position": 13,
+            "position": 16,
             "name": "DocWiz",
             "url": "https://batchrouter.github.io/DocWiz/"
           },
           {
             "@type": "ListItem",
-            "position": 14,
+            "position": 17,
             "name": "CoreWiz",
             "url": "https://batchrouter.github.io/CoreWiz/"
           },
           {
             "@type": "ListItem",
-            "position": 15,
+            "position": 18,
             "name": "DesignWiz",
             "url": "https://batchrouter.github.io/DesignWiz/"
           }
@@ -175,7 +193,7 @@
       <div class="frame hero-grid">
         <div>
           <h1 id="page-title">Free tools for files, storage and APIs</h1>
-          <p class="lead">Find a file, check a backup, inspect a drive or test an API. The Wiz tools are open source and run on Windows, macOS and Linux.</p>
+          <p class="lead">Find a file, check a backup, inspect a drive or test an API. Choose an open-source tool for Windows, macOS or Linux. Windows desktop previews are listed separately.</p>
           <div class="actions">
             <a class="button button-primary" href="/StartWiz/#downloads">Get the Wiz tools</a>
             <a class="button" href="/DocWiz/">Read the guides</a>
@@ -187,6 +205,7 @@
             <li><a href="#find">Find files or search their contents <span class="task-arrow" aria-hidden="true">↓</span></a></li>
             <li><a href="#protect">Copy, archive or check a backup <span class="task-arrow" aria-hidden="true">↓</span></a></li>
             <li><a href="#storage">See what fills a drive <span class="task-arrow" aria-hidden="true">↓</span></a></li>
+            <li><a href="#desktop">Explore Windows previews <span class="task-arrow" aria-hidden="true">↓</span></a></li>
             <li><a href="#integrate">Test an API or connect an MCP client <span class="task-arrow" aria-hidden="true">↓</span></a></li>
           </ul>
         </nav>
@@ -197,17 +216,17 @@
         <h2 id="find-title">Find files and changes</h2>
         <ul class="cards" role="list">
           <li>
-            <h3><a href="/SearchWiz/">SearchWiz</a></h3>
+            <h3><a href="/SearchWiz/"><img src="./assets/searchwiz.svg" width="36" height="36" alt="">SearchWiz</a></h3>
             <p>Find files and folders by name from an index on your computer. Search from the desktop or with the srw command.</p>
             <p class="more"><a href="/DocWiz/searchwiz/" aria-label="SearchWiz guide">Guide</a></p>
           </li>
           <li>
-            <h3><a href="/GrepWiz/">GrepWiz</a></h3>
+            <h3><a href="/GrepWiz/"><img src="./assets/grepwiz.svg" width="36" height="36" alt="">GrepWiz</a></h3>
             <p>Search text inside files, folders or streams. View surrounding lines, emit JSON and preview replacements.</p>
             <p class="more"><a href="/DocWiz/grepwiz/" aria-label="GrepWiz guide">Guide</a></p>
           </li>
           <li>
-            <h3><a href="/WatchWiz/">WatchWiz</a></h3>
+            <h3><a href="/WatchWiz/"><img src="./assets/watchwiz.svg" width="36" height="36" alt="">WatchWiz</a></h3>
             <p>Watch for file creates, edits, renames and removals. Filter events or stream them as JSON Lines.</p>
             <p class="more"><a href="/DocWiz/watchwiz/" aria-label="WatchWiz guide">Guide</a></p>
           </li>
@@ -217,17 +236,17 @@
         <h2 id="protect-title">Copy, archive and verify</h2>
         <ul class="cards" role="list">
           <li>
-            <h3><a href="/CopyWiz/">CopyWiz</a></h3>
+            <h3><a href="/CopyWiz/"><img src="./assets/copywiz.svg" width="36" height="36" alt="">CopyWiz</a></h3>
             <p>Copy files and directory trees. Verify transferred bytes and see which file metadata the destination could preserve.</p>
             <p class="more"><a href="/DocWiz/copywiz/" aria-label="CopyWiz guide">Guide</a> <a href="/CopyWiz/research.html" aria-label="CopyWiz research">Research</a></p>
           </li>
           <li>
-            <h3><a href="/ZipWiz/">ZipWiz</a></h3>
+            <h3><a href="/ZipWiz/"><img src="./assets/zipwiz.svg" width="36" height="36" alt="">ZipWiz</a></h3>
             <p>Browse and extract common archives. Create and verify .zwz archives from the desktop or command line.</p>
             <p class="more"><a href="/DocWiz/zipwiz/" aria-label="ZipWiz guide">Guide</a> <a href="/ZipWiz/research/" aria-label="ZipWiz research">Research</a></p>
           </li>
           <li>
-            <h3><a href="/HashWiz/">HashWiz</a></h3>
+            <h3><a href="/HashWiz/"><img src="./assets/hashwiz.svg" width="36" height="36" alt="">HashWiz</a></h3>
             <p>Create BLAKE3 or SHA-256 manifests, verify copies against them and find byte-identical duplicates.</p>
             <p class="more"><a href="/DocWiz/hashwiz/" aria-label="HashWiz guide">Guide</a></p>
           </li>
@@ -237,17 +256,17 @@
         <h2 id="storage-title">Inspect storage and measure performance</h2>
         <ul class="cards" role="list">
           <li>
-            <h3><a href="/SpaceWiz/">SpaceWiz</a></h3>
+            <h3><a href="/SpaceWiz/"><img src="./assets/spacewiz.svg" width="36" height="36" alt="">SpaceWiz</a></h3>
             <p>See what fills a drive in an interactive treemap. Review large files and folders before deciding what to remove.</p>
             <p class="more"><a href="/DocWiz/spacewiz/" aria-label="SpaceWiz guide">Guide</a></p>
           </li>
           <li>
-            <h3><a href="/DiskWiz/">DiskWiz</a></h3>
+            <h3><a href="/DiskWiz/"><img src="./assets/diskwiz.svg" width="36" height="36" alt="">DiskWiz</a></h3>
             <p>Inspect drives and partition layouts. Plan partition changes and write a new GPT disk image for a test workflow.</p>
             <p class="more"><a href="/DocWiz/diskwiz/" aria-label="DiskWiz guide">Guide</a></p>
           </li>
           <li>
-            <h3><a href="/BenchWiz/">BenchWiz</a></h3>
+            <h3><a href="/BenchWiz/"><img src="./assets/benchwiz.svg" width="36" height="36" alt="">BenchWiz</a></h3>
             <p>Compare repeated command runs and measure temporary-file I/O. Export timings and all raw samples.</p>
             <p class="more"><a href="/DocWiz/benchwiz/" aria-label="BenchWiz guide">Guide</a></p>
           </li>
@@ -257,14 +276,34 @@
         <h2 id="integrate-title">Work with APIs and assistants</h2>
         <ul class="cards" role="list">
           <li>
-            <h3><a href="/ApiWiz/">ApiWiz</a></h3>
+            <h3><a href="/ApiWiz/"><img src="./assets/apiwiz.svg" width="36" height="36" alt="">ApiWiz</a></h3>
             <p>Build and send HTTP requests. Organize collections and inspect the response status, headers and body.</p>
             <p class="more"><a href="/DocWiz/apiwiz/" aria-label="ApiWiz guide">Guide</a></p>
           </li>
           <li>
-            <h3><a href="/McpWiz/">McpWiz</a></h3>
+            <h3><a href="/McpWiz/"><img src="./assets/mcpwiz.svg" width="36" height="36" alt="">McpWiz</a></h3>
             <p>Connect an MCP client to the Wiz file tools in a local workspace. Use read-only tools by default.</p>
             <p class="more"><a href="/DocWiz/mcpwiz/" aria-label="McpWiz guide">Guide</a></p>
+          </li>
+        </ul>
+      </section>
+      <section class="group" id="desktop" aria-labelledby="desktop-title">
+        <h2 id="desktop-title">Windows 11 desktop previews</h2>
+        <ul class="cards" role="list">
+          <li>
+            <h3><a href="/ShellWiz/"><img src="./assets/shellwiz.svg" width="36" height="36" alt="">ShellWiz</a></h3>
+            <p>Personalize the taskbar, switch layouts and snap windows.</p>
+            <p class="more"><a href="https://github.com/BatchRouter/ShellWiz" aria-label="Source for ShellWiz">Source</a></p>
+          </li>
+          <li>
+            <h3><a href="/FileWiz/"><img src="./assets/filewiz.svg" width="36" height="36" alt="">FileWiz</a></h3>
+            <p>Keep folders in tabs and preview files as you browse.</p>
+            <p class="more"><a href="https://github.com/BatchRouter/FileWiz" aria-label="Source for FileWiz">Source</a></p>
+          </li>
+          <li>
+            <h3><a href="/KeyWiz/"><img src="./assets/keywiz.svg" width="36" height="36" alt="">KeyWiz</a></h3>
+            <p>Assign shortcuts to ShellWiz actions and check for conflicts.</p>
+            <p class="more"><a href="https://github.com/BatchRouter/KeyWiz" aria-label="Source for KeyWiz">Source</a></p>
           </li>
         </ul>
       </section>
@@ -272,22 +311,22 @@
         <h2 id="resources-title">Download, learn and develop</h2>
         <ul class="cards" role="list">
           <li>
-            <h3><a href="/StartWiz/">StartWiz</a></h3>
+            <h3><a href="/StartWiz/"><img src="./assets/startwiz.svg" width="36" height="36" alt="">StartWiz</a></h3>
             <p>Choose your operating system and get installers, portable packages and SHA-256 checksums.</p>
             <p class="more"><a href="https://github.com/BatchRouter/StartWiz" aria-label="Source for StartWiz">Source</a></p>
           </li>
           <li>
-            <h3><a href="/DocWiz/">DocWiz</a></h3>
+            <h3><a href="/DocWiz/"><img src="./assets/docwiz.svg" width="36" height="36" alt="">DocWiz</a></h3>
             <p>Find command examples, installation guides and troubleshooting for the Wiz tools.</p>
             <p class="more"><a href="https://github.com/BatchRouter/DocWiz" aria-label="Source for DocWiz">Source</a></p>
           </li>
           <li>
-            <h3><a href="/CoreWiz/">CoreWiz</a></h3>
+            <h3><a href="/CoreWiz/"><img src="./assets/corewiz.svg" width="36" height="36" alt="">CoreWiz</a></h3>
             <p>Set up the developer workspace, find shared Rust crates and explore reproducible research.</p>
             <p class="more"><a href="https://github.com/BatchRouter/CoreWiz" aria-label="Source for CoreWiz">Source</a></p>
           </li>
           <li>
-            <h3><a href="/DesignWiz/">DesignWiz</a></h3>
+            <h3><a href="/DesignWiz/"><img src="./assets/designwiz.svg" width="36" height="36" alt="">DesignWiz</a></h3>
             <p>Try the Wiz color palettes, form controls and searchable settings. Use the same styles in your own projects.</p>
             <p class="more"><a href="https://github.com/BatchRouter/DesignWiz" aria-label="Source for DesignWiz">Source</a></p>
           </li>
