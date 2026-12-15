@@ -61,8 +61,7 @@ def check():
         slug = entry["name"]
         assert entry["url"] == f"{HOME}{slug}/"
         guide = f"/DocWiz/{slug.lower()}/"
-        source = f"https://github.com/BatchRouter/{slug}"
-        assert page.links.intersection({guide, source}), f"Missing guide or source for {slug}"
+        assert guide in page.links, f"Missing guide for {slug}"
     urls = {HOME, *page.products}
     assert len(urls) == len(entries) + 1, "Duplicate product URL"
     sitemap = ElementTree.parse(ROOT / "sitemap.xml")
