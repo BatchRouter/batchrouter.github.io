@@ -1,6 +1,22 @@
-# Wiz tools
+<h1><img src=".github/wiz-mark.svg" width="42" height="42" alt=""> Wiz tools</h1>
 
-The [Wiz tools homepage](https://batchrouter.github.io/) helps visitors choose an open-source tool for files, storage or APIs. Each product site is built and published from its own public repository.
+Find the Wiz tool that fits what you need to search, copy, inspect, or verify.
+
+## Open the directory
+
+**[Browse Wiz tools](https://batchrouter.github.io/)** or run the public catalog locally with Git and Python 3.
+
+```sh
+git clone https://github.com/BatchRouter/batchrouter.github.io.git
+cd batchrouter.github.io
+python -m http.server 8000 --bind 127.0.0.1
+```
+
+Open [the local homepage](http://127.0.0.1:8000/).
+
+[Website](https://batchrouter.github.io/) · [Downloads](https://batchrouter.github.io/StartWiz/#downloads) · [Docs](https://batchrouter.github.io/DocWiz/) · [Contribute](CONTRIBUTING.md)
+
+## Quick start
 
 | Website | What it does | Source |
 | --- | --- | --- |
@@ -19,21 +35,19 @@ The [Wiz tools homepage](https://batchrouter.github.io/) helps visitors choose a
 | [DocWiz](https://batchrouter.github.io/DocWiz/) | Find command examples, installation guides and troubleshooting for the Wiz tools. | [GitHub](https://github.com/BatchRouter/DocWiz) |
 | [CoreWiz](https://batchrouter.github.io/CoreWiz/) | Set up the developer workspace, find shared Rust crates and explore reproducible research. | [GitHub](https://github.com/BatchRouter/CoreWiz) |
 | [DesignWiz](https://batchrouter.github.io/DesignWiz/) | Try the Wiz palettes, controls and searchable settings. Reuse the shared stylesheet. | [GitHub](https://github.com/BatchRouter/DesignWiz) |
-
-## Preview the homepage
-
-From the repository root, run `python -m http.server 8000 --bind 127.0.0.1` and open `http://127.0.0.1:8000/`. The public homepage is a static page served by GitHub Pages from this repository.
+| [ShellWiz](https://batchrouter.github.io/ShellWiz/) | Customize the Windows taskbar, Start launcher and compatible Wiz app colors. | [GitHub](https://github.com/BatchRouter/ShellWiz) |
+| [FileWiz](https://batchrouter.github.io/FileWiz/) | Browse folders in tabs and preview files in a native Windows app. | [GitHub](https://github.com/BatchRouter/FileWiz) |
+| [KeyWiz](https://batchrouter.github.io/KeyWiz/) | Choose keyboard shortcuts for ShellWiz actions. | [GitHub](https://github.com/BatchRouter/KeyWiz) |
 
 ## Search and sitemap files
 
-The root `sitemap.xml` lists the canonical homepage and the fourteen product homepages. `robots.txt` links to it and to each product’s sitemap. Update the homepage, sitemap and robots references together when a project joins or moves. The existing public `.txt` verification file remains at the root for [IndexNow](https://www.indexnow.org/).
+The root `sitemap.xml` lists the canonical homepage and the product homepages listed in the catalog. `robots.txt` links to it and to each product’s sitemap. Update the homepage, sitemap and robots references together when a project joins or moves. The existing public `.txt` verification file remains at the root for [IndexNow](https://www.indexnow.org/).
 
 ## Website analytics
 
 The homepage uses the shared consent interface and loader from [CoreWiz](https://github.com/BatchRouter/CoreWiz/tree/main/presentation/analytics). Analytics runs only on the public homepage after acceptance. [Privacy notice](https://batchrouter.github.io/DocWiz/privacy/)
 
 The bundled Inter font is licensed under the [SIL Open Font License 1.1](assets/Inter-LICENSE.txt).
-
 
 ## Contributing and license
 

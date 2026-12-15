@@ -108,3 +108,6 @@ h3 { font-size: 1.15rem; letter-spacing: -.01em; }
   .hero-grid { grid-template-columns: 1fr; }
   h1 { max-width: 16ch; }
 }
+
+.cards h3 a { display: inline-flex; gap: .6rem; align-items: center; }
+.cards h3 img { flex: none; }
