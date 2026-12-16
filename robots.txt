@@ -11,6 +11,7 @@ Sitemap: https://batchrouter.github.io/HashWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/SpaceWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/DiskWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/BenchWiz/sitemap.xml
+Sitemap: https://batchrouter.github.io/TaskWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/ApiWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/McpWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/StartWiz/sitemap.xml

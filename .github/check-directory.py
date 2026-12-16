@@ -51,10 +51,13 @@ def check():
     installers = {
         "StartWiz", "ApiWiz", "BenchWiz", "CopyWiz", "DiskWiz", "FileWiz",
         "GrepWiz", "HashWiz", "KeyWiz", "McpWiz", "SearchWiz", "ShellWiz",
-        "SpaceWiz", "WatchWiz", "ZipWiz",
+        "SpaceWiz", "TaskWiz", "WatchWiz", "ZipWiz",
     }
     setup = "https://github.com/BatchRouter/StartWiz/releases/latest/download/"
     expected = {f"{setup}{name}-Setup.ewz" for name in installers}
+    offline = "https://github.com/BatchRouter/StartWiz/releases/download/v0.3.0/"
+    expected |= {f"{offline}{name}.ewz" for name in installers - {"StartWiz"}}
+    assert f"{offline}SHA256SUMS" in page.links, "Missing offline app checksums"
     actual = {link for link in page.links if link.endswith(".ewz")}
     assert actual == expected, f"Check installer links: {actual ^ expected}"
     for link in page.links:
