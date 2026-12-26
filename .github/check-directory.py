@@ -48,13 +48,13 @@ def check():
     page.feed((ROOT / "index.html").read_text(encoding="utf-8"))
     page.close()
     assert page.canonicals == [HOME], "Check the homepage canonical URL"
-    installers = {
-        "StartWiz", "ApiWiz", "BenchWiz", "CopyWiz", "DiskWiz", "FileWiz",
-        "GrepWiz", "HashWiz", "KeyWiz", "McpWiz", "SearchWiz", "ShellWiz",
-        "SpaceWiz", "WatchWiz", "ZipWiz",
-    }
-    setup = "https://github.com/BatchRouter/StartWiz/releases/latest/download/"
-    expected = {f"{setup}{name}-Setup.ewz" for name in installers}
+    # Every app brings its own installer. DiskWiz has none before 0.2.1.
+    releases = "https://github.com/BatchRouter/"
+    previews = {"ShellWiz": "v0.1.16", "FileWiz": "v0.2.0", "KeyWiz": "v0.2.0"}
+    expected = {f"{releases}{name}/releases/download/{tag}/{name}-Setup.ewz" for name, tag in previews.items()}
+    expected |= {f"{releases}{name}/releases/latest/download/{name}-Setup.ewz" for name in (
+        "StartWiz", "StoreWiz", "ApiWiz", "BenchWiz", "CopyWiz", "DesignWiz", "GrepWiz", "HashWiz",
+        "McpWiz", "SearchWiz", "SortWiz", "SpaceWiz", "TaskWiz", "WatchWiz", "ZipWiz")}
     actual = {link for link in page.links if link.endswith(".ewz")}
     assert actual == expected, f"Check installer links: {actual ^ expected}"
     for link in page.links:
@@ -70,7 +70,9 @@ def check():
         slug = entry["name"]
         assert entry["url"] == f"{HOME}{slug}/"
         guide = f"/DocWiz/{slug.lower()}/"
-        assert guide in page.links, f"Missing guide for {slug}"
+        # DocWiz 0.2.2 brings these three manuals. Link them when it is published.
+        waiting = slug in {"SortWiz", "StoreWiz", "TaskWiz"}
+        assert (guide in page.links) != waiting, f"Check the guide link for {slug}"
     urls = {HOME, *page.products}
     assert len(urls) == len(entries) + 1, "Duplicate product URL"
     sitemap = ElementTree.parse(ROOT / "sitemap.xml")

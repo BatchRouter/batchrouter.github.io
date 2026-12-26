@@ -22,31 +22,34 @@ Open [the local homepage](http://127.0.0.1:8000/).
 
 | Website | What it does | Guide and source |
 | --- | --- | --- |
-| [SearchWiz](https://batchrouter.github.io/SearchWiz/) | Find files and folders by name from an index on your computer. Search from the desktop or with the srw command. | [Guide](https://batchrouter.github.io/DocWiz/searchwiz/) · [GitHub](https://github.com/BatchRouter/SearchWiz) |
-| [GrepWiz](https://batchrouter.github.io/GrepWiz/) | Search text inside files, folders or streams. View surrounding lines, emit JSON and preview replacements. | [Guide](https://batchrouter.github.io/DocWiz/grepwiz/) · [GitHub](https://github.com/BatchRouter/GrepWiz) |
-| [WatchWiz](https://batchrouter.github.io/WatchWiz/) | Watch for file creates, edits, renames and removals. Filter events or stream them as JSON Lines. | [Guide](https://batchrouter.github.io/DocWiz/watchwiz/) · [GitHub](https://github.com/BatchRouter/WatchWiz) |
-| [CopyWiz](https://batchrouter.github.io/CopyWiz/) | Copy files and directory trees. Verify transferred bytes and see which file metadata the destination could preserve. | [Guide](https://batchrouter.github.io/DocWiz/copywiz/) · [GitHub](https://github.com/BatchRouter/CopyWiz) |
-| [ZipWiz](https://batchrouter.github.io/ZipWiz/) | Browse and extract common archives. Create and verify .zwz archives from the desktop or command line. | [Guide](https://batchrouter.github.io/DocWiz/zipwiz/) · [GitHub](https://github.com/BatchRouter/ZipWiz) |
-| [HashWiz](https://batchrouter.github.io/HashWiz/) | Create BLAKE3 or SHA-256 manifests, verify copies against them and find byte-identical duplicates. | [Guide](https://batchrouter.github.io/DocWiz/hashwiz/) · [GitHub](https://github.com/BatchRouter/HashWiz) |
-| [SpaceWiz](https://batchrouter.github.io/SpaceWiz/) | See what fills a drive in an interactive treemap. Review large files and folders before deciding what to remove. | [Guide](https://batchrouter.github.io/DocWiz/spacewiz/) · [GitHub](https://github.com/BatchRouter/SpaceWiz) |
-| [DiskWiz](https://batchrouter.github.io/DiskWiz/) | Inspect drives and partition layouts. Plan partition changes and write a new GPT disk image for a test workflow. | [Guide](https://batchrouter.github.io/DocWiz/diskwiz/) · [GitHub](https://github.com/BatchRouter/DiskWiz) |
-| [BenchWiz](https://batchrouter.github.io/BenchWiz/) | Compare repeated command runs and measure temporary-file I/O. Export timings and all raw samples. | [Guide](https://batchrouter.github.io/DocWiz/benchwiz/) · [GitHub](https://github.com/BatchRouter/BenchWiz) |
-| [ApiWiz](https://batchrouter.github.io/ApiWiz/) | Build and send HTTP requests. Organize collections and inspect the response status, headers and body. | [Guide](https://batchrouter.github.io/DocWiz/apiwiz/) · [GitHub](https://github.com/BatchRouter/ApiWiz) |
-| [McpWiz](https://batchrouter.github.io/McpWiz/) | Give an AI client read-only access to a workspace. Search text, compare folders, hash files and look up any Wiz guide. | [Guide](https://batchrouter.github.io/DocWiz/mcpwiz/) · [GitHub](https://github.com/BatchRouter/McpWiz) |
-| [StartWiz](https://batchrouter.github.io/StartWiz/) | Choose compatible apps in the StartWiz desktop picker, run the terminal installer or download individual packages. | [Guide](https://batchrouter.github.io/DocWiz/startwiz/) · [GitHub](https://github.com/BatchRouter/StartWiz) |
-| [DocWiz](https://batchrouter.github.io/DocWiz/) | Search the Wiz manuals for install commands, examples and troubleshooting. Download the guides for offline use. | [Guide](https://batchrouter.github.io/DocWiz/docwiz/) · [GitHub](https://github.com/BatchRouter/DocWiz) |
-| [CoreWiz](https://batchrouter.github.io/CoreWiz/) | Set up the developer workspace, find shared Rust crates and explore reproducible research. | [Guide](https://batchrouter.github.io/DocWiz/corewiz/) · [GitHub](https://github.com/BatchRouter/CoreWiz) |
-| [DesignWiz](https://batchrouter.github.io/DesignWiz/) | Try the Wiz palettes, controls and searchable settings. Reuse the shared stylesheet. | [Guide](https://batchrouter.github.io/DocWiz/designwiz/) · [GitHub](https://github.com/BatchRouter/DesignWiz) |
-| [ShellWiz](https://batchrouter.github.io/ShellWiz/) | Customize the Windows taskbar, Start launcher and compatible Wiz app colors. | [Guide](https://batchrouter.github.io/DocWiz/shellwiz/) · [GitHub](https://github.com/BatchRouter/ShellWiz) |
-| [FileWiz](https://batchrouter.github.io/FileWiz/) | Browse folders in tabs and preview files in a native Windows app. | [Guide](https://batchrouter.github.io/DocWiz/filewiz/) · [GitHub](https://github.com/BatchRouter/FileWiz) |
-| [KeyWiz](https://batchrouter.github.io/KeyWiz/) | Choose keyboard shortcuts for ShellWiz actions. | [Guide](https://batchrouter.github.io/DocWiz/keywiz/) · [GitHub](https://github.com/BatchRouter/KeyWiz) |
-| [ExeWiz](https://batchrouter.github.io/ExeWiz/) | Open Wiz online installers or build portable app packages. Start with a native launcher kit for the 0.4.1 developer preview. | [Guide](https://batchrouter.github.io/DocWiz/exewiz/) · [GitHub](https://github.com/BatchRouter/ExeWiz) |
+| [SearchWiz](https://batchrouter.github.io/SearchWiz/) | Find a file or folder by name, with an index that stays on your computer. | [Guide](https://batchrouter.github.io/DocWiz/searchwiz/) · [GitHub](https://github.com/BatchRouter/SearchWiz) |
+| [GrepWiz](https://batchrouter.github.io/GrepWiz/) | Search inside files and look at replacements before you make them. | [Guide](https://batchrouter.github.io/DocWiz/grepwiz/) · [GitHub](https://github.com/BatchRouter/GrepWiz) |
+| [WatchWiz](https://batchrouter.github.io/WatchWiz/) | See files change live, or send the changes to a script. | [Guide](https://batchrouter.github.io/DocWiz/watchwiz/) · [GitHub](https://github.com/BatchRouter/WatchWiz) |
+| [CopyWiz](https://batchrouter.github.io/CopyWiz/) | Copy a folder, verify every byte and see which file details made it across. | [Guide](https://batchrouter.github.io/DocWiz/copywiz/) · [GitHub](https://github.com/BatchRouter/CopyWiz) |
+| [ZipWiz](https://batchrouter.github.io/ZipWiz/) | Pack, browse, test and restore archives from the desktop or the command line. | [Guide](https://batchrouter.github.io/DocWiz/zipwiz/) · [GitHub](https://github.com/BatchRouter/ZipWiz) |
+| [HashWiz](https://batchrouter.github.io/HashWiz/) | Check that files are complete and find files with the same content. | [Guide](https://batchrouter.github.io/DocWiz/hashwiz/) · [GitHub](https://github.com/BatchRouter/HashWiz) |
+| [SortWiz](https://batchrouter.github.io/SortWiz/) | Sort a folder full of files into folders by what is in them. | [GitHub](https://github.com/BatchRouter/SortWiz) |
+| [SpaceWiz](https://batchrouter.github.io/SpaceWiz/) | See what filled your disk and follow the biggest blocks down to the files. | [Guide](https://batchrouter.github.io/DocWiz/spacewiz/) · [GitHub](https://github.com/BatchRouter/SpaceWiz) |
+| [DiskWiz](https://batchrouter.github.io/DiskWiz/) | See your disks and partitions, plan changes and make new disk images. | [Guide](https://batchrouter.github.io/DocWiz/diskwiz/) · [GitHub](https://github.com/BatchRouter/DiskWiz) |
+| [TaskWiz](https://batchrouter.github.io/TaskWiz/) | See which programs use your processor, memory and disk. | [GitHub](https://github.com/BatchRouter/TaskWiz) |
+| [BenchWiz](https://batchrouter.github.io/BenchWiz/) | Measure how long commands take and how fast a disk is. | [Guide](https://batchrouter.github.io/DocWiz/benchwiz/) · [GitHub](https://github.com/BatchRouter/BenchWiz) |
+| [ApiWiz](https://batchrouter.github.io/ApiWiz/) | Send HTTP requests, read the responses and keep the calls you want to run again. | [Guide](https://batchrouter.github.io/DocWiz/apiwiz/) · [GitHub](https://github.com/BatchRouter/ApiWiz) |
+| [McpWiz](https://batchrouter.github.io/McpWiz/) | Let an AI assistant use the Wiz tools, with your permission. | [Guide](https://batchrouter.github.io/DocWiz/mcpwiz/) · [GitHub](https://github.com/BatchRouter/McpWiz) |
+| [ShellWiz](https://batchrouter.github.io/ShellWiz/) | Replace the Windows taskbar with one you can arrange yourself. | [Guide](https://batchrouter.github.io/DocWiz/shellwiz/) · [GitHub](https://github.com/BatchRouter/ShellWiz) |
+| [FileWiz](https://batchrouter.github.io/FileWiz/) | Open folders in tabs, preview files and stay on the keyboard. | [Guide](https://batchrouter.github.io/DocWiz/filewiz/) · [GitHub](https://github.com/BatchRouter/FileWiz) |
+| [KeyWiz](https://batchrouter.github.io/KeyWiz/) | Give the ShellWiz actions you use most a shortcut of their own. | [Guide](https://batchrouter.github.io/DocWiz/keywiz/) · [GitHub](https://github.com/BatchRouter/KeyWiz) |
+| [StartWiz](https://batchrouter.github.io/StartWiz/) | Choose several Wiz tools and install them in one go. | [Guide](https://batchrouter.github.io/DocWiz/startwiz/) · [GitHub](https://github.com/BatchRouter/StartWiz) |
+| [StoreWiz](https://batchrouter.github.io/StoreWiz/) | Find an app, install it with one click and keep it up to date. | [GitHub](https://github.com/BatchRouter/StoreWiz) |
+| [ExeWiz](https://batchrouter.github.io/ExeWiz/) | Run, install and build apps packed in one .ewz file. | [Guide](https://batchrouter.github.io/DocWiz/exewiz/) · [GitHub](https://github.com/BatchRouter/ExeWiz) |
+| [DocWiz](https://batchrouter.github.io/DocWiz/) | Read the manuals for the Wiz tools, also without an internet connection. | [Guide](https://batchrouter.github.io/DocWiz/docwiz/) · [GitHub](https://github.com/BatchRouter/DocWiz) |
+| [DesignWiz](https://batchrouter.github.io/DesignWiz/) | Use the Wiz icons, colours and controls in your own pages and apps. For developers. | [Guide](https://batchrouter.github.io/DocWiz/designwiz/) · [GitHub](https://github.com/BatchRouter/DesignWiz) |
+| [CoreWiz](https://batchrouter.github.io/CoreWiz/) | Set up a computer for Wiz development and find the code the apps share. For developers. | [Guide](https://batchrouter.github.io/DocWiz/corewiz/) · [GitHub](https://github.com/BatchRouter/CoreWiz) |
 
 ## Install the Wiz tools
 
 Download [StartWiz .ewz](https://github.com/BatchRouter/StartWiz/releases/latest/download/StartWiz-Setup.ewz) and check it against the release's [SHA-256 manifest](https://github.com/BatchRouter/StartWiz/releases/latest/download/SHA256SUMS). Open the online installer with [ExeWiz](https://github.com/BatchRouter/ExeWiz), then choose compatible tools and confirm in the StartWiz desktop picker. The picker targets Windows, Linux and macOS on x64 and ARM64. Use a native download if you prefer.
 
-When you open a tool's `.ewz` file from the directory, StartWiz opens with that tool selected on supported systems. ShellWiz, FileWiz and KeyWiz are Windows 11 x64 previews. The [StartWiz portal](https://batchrouter.github.io/StartWiz/#downloads) also lists native packages and checksums by platform.
+Every tool also has its own `.ewz` file. ShellWiz, FileWiz and KeyWiz are previews for Windows 11. FileWiz and KeyWiz run on x64 and ARM64, and ShellWiz on x64. The [StartWiz portal](https://batchrouter.github.io/StartWiz/#downloads) also lists native packages and checksums by platform.
 
 ## Search and sitemap files
 
@@ -54,7 +57,7 @@ The root `sitemap.xml` lists the canonical homepage and the product homepages li
 
 ## Website analytics
 
-The homepage uses the shared consent interface and loader from [CoreWiz](https://github.com/BatchRouter/CoreWiz/tree/main/presentation/analytics). Analytics runs only on the public homepage after acceptance. [Privacy notice](https://batchrouter.github.io/DocWiz/privacy/)
+The homepage uses the shared consent interface and loader from [DesignWiz](https://github.com/BatchRouter/DesignWiz/tree/main/website/analytics). Analytics runs only on the public homepage after acceptance. [Privacy notice](https://batchrouter.github.io/DocWiz/privacy/)
 
 The bundled Inter font is licensed under the [SIL Open Font License 1.1](assets/Inter-LICENSE.txt).
 
