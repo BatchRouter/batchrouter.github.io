@@ -54,7 +54,7 @@ def check():
     expected = {f"{releases}{name}/releases/download/{tag}/{name}-Setup.ewz" for name, tag in previews.items()}
     expected |= {f"{releases}{name}/releases/latest/download/{name}-Setup.ewz" for name in (
         "StartWiz", "StoreWiz", "ApiWiz", "BenchWiz", "CopyWiz", "DesignWiz", "GrepWiz", "HashWiz",
-        "McpWiz", "SearchWiz", "SortWiz", "SpaceWiz", "TaskWiz", "WatchWiz", "ZipWiz")}
+        "McpWiz", "SearchWiz", "SortWiz", "SpaceWiz", "TaskWiz", "TermWiz", "WatchWiz", "ZipWiz")}
     actual = {link for link in page.links if link.endswith(".ewz")}
     assert actual == expected, f"Check installer links: {actual ^ expected}"
     for link in page.links:
@@ -70,8 +70,8 @@ def check():
         slug = entry["name"]
         assert entry["url"] == f"{HOME}{slug}/"
         guide = f"/DocWiz/{slug.lower()}/"
-        # DocWiz 0.2.2 brings these three manuals. Link them when it is published.
-        waiting = slug in {"SortWiz", "StoreWiz", "TaskWiz"}
+        # DocWiz 0.2.2 brings these manuals. Link them when it is published.
+        waiting = slug in {"SortWiz", "StoreWiz", "TaskWiz", "TermWiz"}
         assert (guide in page.links) != waiting, f"Check the guide link for {slug}"
     urls = {HOME, *page.products}
     assert len(urls) == len(entries) + 1, "Duplicate product URL"
