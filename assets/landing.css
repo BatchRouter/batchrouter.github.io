@@ -102,8 +102,13 @@ h3 { font-size: 1.15rem; letter-spacing: -.01em; }
 .cards h3 a { color: var(--text); text-decoration: none; }
 .cards h3 a:hover, .cards h3 a:focus-visible { color: var(--accent); text-decoration: underline; }
 .cards p { margin: .5rem 0 .45rem; color: var(--muted); }
-.cards .more { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: auto; }
+.cards .more { display: flex; flex-wrap: wrap; gap: 0 .75rem; margin-top: auto; }
 .cards .more a { display: inline-flex; min-height: 2.75rem; align-items: center; font-weight: 620; }
+
+.packages { border-top: 1px solid var(--line); }
+.packages summary { cursor: pointer; color: var(--accent); font-weight: 620; padding-block: .6rem; }
+.packages summary:hover { text-decoration: underline; }
+.packages a { display: block; padding-block: .6rem; }
 
 @media (max-width: 49rem) {
   .hero-grid { grid-template-columns: 1fr; }

@@ -36,7 +36,7 @@ Open [the local homepage](http://127.0.0.1:8000/).
 | [TermWiz](https://batchrouter.github.io/TermWiz/) | Run PowerShell, WSL, Bash and other shells in tabs and split panes. | [Features](https://github.com/BatchRouter/TermWiz/blob/main/docs/features.md) · [GitHub](https://github.com/BatchRouter/TermWiz) |
 | [ApiWiz](https://batchrouter.github.io/ApiWiz/) | Send HTTP requests, read the responses and keep the calls you want to run again. | [Guide](https://batchrouter.github.io/DocWiz/apiwiz/) · [GitHub](https://github.com/BatchRouter/ApiWiz) |
 | [McpWiz](https://batchrouter.github.io/McpWiz/) | Let an AI assistant use the Wiz tools, with your permission. | [Guide](https://batchrouter.github.io/DocWiz/mcpwiz/) · [GitHub](https://github.com/BatchRouter/McpWiz) |
-| [ShellWiz](https://batchrouter.github.io/ShellWiz/) | Replace the Windows taskbar with one you can arrange yourself. | [Guide](https://batchrouter.github.io/DocWiz/shellwiz/) · [GitHub](https://github.com/BatchRouter/ShellWiz) |
+| [ShellWiz](https://batchrouter.github.io/ShellWiz/) | Customize your Windows taskbar or try a Linux desktop session. | [Guide](https://batchrouter.github.io/DocWiz/shellwiz/) · [GitHub](https://github.com/BatchRouter/ShellWiz) |
 | [FileWiz](https://batchrouter.github.io/FileWiz/) | Open folders in tabs, preview files and stay on the keyboard. | [Guide](https://batchrouter.github.io/DocWiz/filewiz/) · [GitHub](https://github.com/BatchRouter/FileWiz) |
 | [KeyWiz](https://batchrouter.github.io/KeyWiz/) | Give the ShellWiz actions you use most a shortcut of their own. | [Guide](https://batchrouter.github.io/DocWiz/keywiz/) · [GitHub](https://github.com/BatchRouter/KeyWiz) |
 | [StartWiz](https://batchrouter.github.io/StartWiz/) | Choose several Wiz tools and install them in one go. | [Guide](https://batchrouter.github.io/DocWiz/startwiz/) · [GitHub](https://github.com/BatchRouter/StartWiz) |
@@ -48,9 +48,11 @@ Open [the local homepage](http://127.0.0.1:8000/).
 
 ## Install the Wiz tools
 
-Download [StartWiz .ewz](https://github.com/BatchRouter/StartWiz/releases/latest/download/StartWiz-Setup.ewz) and check it against the release's [SHA-256 manifest](https://github.com/BatchRouter/StartWiz/releases/latest/download/SHA256SUMS). Open the online installer with [ExeWiz](https://github.com/BatchRouter/ExeWiz), then choose compatible tools and confirm in the StartWiz desktop picker. The picker targets Windows, Linux and macOS on x64 and ARM64. Use a native download if you prefer.
+Open [StartWiz .ewz](https://github.com/BatchRouter/StartWiz/releases/latest/download/StartWiz-Setup.ewz) with [ExeWiz](https://batchrouter.github.io/ExeWiz/#download) to choose and download several tools online. Check the [StartWiz SHA-256 manifest](https://github.com/BatchRouter/StartWiz/releases/latest/download/SHA256SUMS) for the picker itself. For a single app, open its **Setup .ewz** with ExeWiz.
 
-Every tool also has its own `.ewz` file. ShellWiz, FileWiz and KeyWiz are previews for Windows 11. FileWiz and KeyWiz run on x64 and ARM64, and ShellWiz on x64. The [StartWiz portal](https://batchrouter.github.io/StartWiz/#downloads) also lists native packages and checksums by platform.
+For offline installation, expand **Offline packages** on the app’s card. Choose the file for your operating system and processor. **All packages** opens the release for additional formats. Before transferring the file, compare its SHA-256 hash with the entry for that filename in the same release’s checksums. The [StartWiz verification guide](https://batchrouter.github.io/StartWiz/#verify) includes commands for Windows, Linux and macOS.
+
+FileWiz and KeyWiz are Windows 11 previews for x64 and ARM64. ShellWiz is available for Windows 11 and Linux on x64. The StartWiz picker and StoreWiz need a connection to fetch additional apps.
 
 ## Search and sitemap files
 
