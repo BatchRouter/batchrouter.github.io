@@ -15,6 +15,8 @@ class Directory(HTMLParser):
         self.links = set()
         self.canonicals = []
         self.products = []
+        self.packages = {}
+        self.in_packages = False
         self.structured = False
         self.heading = False
 
@@ -26,6 +28,11 @@ class Directory(HTMLParser):
             self.structured = values.get("type") == "application/ld+json"
         if tag == "link" and values.get("rel") == "canonical":
             self.canonicals.append(values["href"])
+        if tag == "details" and values.get("class") == "packages":
+            self.in_packages = True
+            self.packages[self.products[-1]] = set()
+        if tag == "a" and self.in_packages:
+            self.packages[self.products[-1]].add(values["href"])
         if tag == "a" and self.heading:
             self.products.append(urljoin(HOME, values["href"]))
         for key in ("src", "href"):
@@ -33,6 +40,8 @@ class Directory(HTMLParser):
                 self.links.add(values[key])
 
     def handle_endtag(self, tag):
+        if tag == "details":
+            self.in_packages = False
         if tag == "script":
             self.structured = False
         if tag == "h3":
@@ -48,16 +57,13 @@ def check():
     page.feed((ROOT / "index.html").read_text(encoding="utf-8"))
     page.close()
     assert page.canonicals == [HOME], "Check the homepage canonical URL"
-    installers = {
-        "StartWiz", "ApiWiz", "BenchWiz", "CopyWiz", "DiskWiz", "FileWiz",
-        "GrepWiz", "HashWiz", "KeyWiz", "McpWiz", "SearchWiz", "ShellWiz",
-        "SpaceWiz", "TaskWiz", "WatchWiz", "ZipWiz",
-    }
-    setup = "https://github.com/BatchRouter/StartWiz/releases/latest/download/"
-    expected = {f"{setup}{name}-Setup.ewz" for name in installers}
-    offline = "https://github.com/BatchRouter/StartWiz/releases/download/v0.3.0/"
-    expected |= {f"{offline}{name}.ewz" for name in installers - {"StartWiz"}}
-    assert f"{offline}SHA256SUMS" in page.links, "Missing offline app checksums"
+    # Every app brings its own installer. DiskWiz has none before 0.2.1.
+    releases = "https://github.com/BatchRouter/"
+    previews = {"ShellWiz": "v0.1.17", "FileWiz": "v0.2.0", "KeyWiz": "v0.2.0"}
+    expected = {f"{releases}{name}/releases/download/{tag}/{name}-Setup.ewz" for name, tag in previews.items()}
+    expected |= {f"{releases}{name}/releases/latest/download/{name}-Setup.ewz" for name in (
+        "StartWiz", "StoreWiz", "ApiWiz", "BenchWiz", "CopyWiz", "DesignWiz", "GrepWiz", "HashWiz",
+        "McpWiz", "SearchWiz", "SortWiz", "SpaceWiz", "TaskWiz", "TermWiz", "WatchWiz", "ZipWiz")}
     actual = {link for link in page.links if link.endswith(".ewz")}
     assert actual == expected, f"Check installer links: {actual ^ expected}"
     for link in page.links:
@@ -71,9 +77,22 @@ def check():
     assert [item["url"] for item in entries] == page.products, "Catalog and JSON-LD differ"
     for entry in entries:
         slug = entry["name"]
+        # A release and its manifest must belong to this card, including previews.
+        base = f"{releases}{slug}/releases/"
+        release = base + ("tag/" + previews[slug] if slug in previews else "latest")
+        download = release.replace("/tag/", "/download/") if slug in previews else release + "/download"
+        manifest = "SHA256SUMS.txt" if slug == "SpaceWiz" else "SHA256SUMS"
+        packages = page.packages[entry["url"]]
+        assert release in packages and f"{download}/{manifest}" in packages, slug
+        native = packages - {release, f"{download}/{manifest}"}
+        assert all(link.startswith(download + "/") and not link.endswith(".ewz") for link in native), slug
+        if slug not in {"DiskWiz", "ExeWiz", "DocWiz", "DesignWiz", "CoreWiz"}:
+            assert native, f"Missing native packages for {slug}"
         assert entry["url"] == f"{HOME}{slug}/"
         guide = f"/DocWiz/{slug.lower()}/"
-        assert guide in page.links, f"Missing guide for {slug}"
+        # DocWiz 0.2.2 brings these manuals. Link them when it is published.
+        waiting = slug in {"SortWiz", "StoreWiz", "TaskWiz", "TermWiz"}
+        assert (guide in page.links) != waiting, f"Check the guide link for {slug}"
     urls = {HOME, *page.products}
     assert len(urls) == len(entries) + 1, "Duplicate product URL"
     sitemap = ElementTree.parse(ROOT / "sitemap.xml")
