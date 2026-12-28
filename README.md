@@ -28,23 +28,26 @@ Open [the local homepage](http://127.0.0.1:8000/).
 | [CopyWiz](https://batchrouter.github.io/CopyWiz/) | Copy a folder, verify every byte and see which file details made it across. | [Guide](https://batchrouter.github.io/DocWiz/copywiz/) · [GitHub](https://github.com/BatchRouter/CopyWiz) |
 | [ZipWiz](https://batchrouter.github.io/ZipWiz/) | Pack, browse, test and restore archives from the desktop or the command line. | [Guide](https://batchrouter.github.io/DocWiz/zipwiz/) · [GitHub](https://github.com/BatchRouter/ZipWiz) |
 | [HashWiz](https://batchrouter.github.io/HashWiz/) | Check that files are complete and find files with the same content. | [Guide](https://batchrouter.github.io/DocWiz/hashwiz/) · [GitHub](https://github.com/BatchRouter/HashWiz) |
-| [SortWiz](https://batchrouter.github.io/SortWiz/) | Sort a folder full of files into folders by what is in them. | [GitHub](https://github.com/BatchRouter/SortWiz) |
+| [SortWiz](https://batchrouter.github.io/SortWiz/) | Sort a folder full of files into folders by what is in them. | [Guide](https://batchrouter.github.io/DocWiz/sortwiz/) · [GitHub](https://github.com/BatchRouter/SortWiz) |
 | [SpaceWiz](https://batchrouter.github.io/SpaceWiz/) | See what filled your disk and follow the biggest blocks down to the files. | [Guide](https://batchrouter.github.io/DocWiz/spacewiz/) · [GitHub](https://github.com/BatchRouter/SpaceWiz) |
 | [DiskWiz](https://batchrouter.github.io/DiskWiz/) | See your disks and partitions, plan changes and make new disk images. | [Guide](https://batchrouter.github.io/DocWiz/diskwiz/) · [GitHub](https://github.com/BatchRouter/DiskWiz) |
-| [TaskWiz](https://batchrouter.github.io/TaskWiz/) | See which programs use your processor, memory and disk. | [GitHub](https://github.com/BatchRouter/TaskWiz) |
-| [BenchWiz](https://batchrouter.github.io/BenchWiz/) | Measure how long commands take and how fast a disk is. | [Guide](https://batchrouter.github.io/DocWiz/benchwiz/) · [GitHub](https://github.com/BatchRouter/BenchWiz) |
-| [TermWiz](https://batchrouter.github.io/TermWiz/) | Run PowerShell, WSL, Bash and other shells in tabs and split panes. | [Features](https://github.com/BatchRouter/TermWiz/blob/main/docs/features.md) · [GitHub](https://github.com/BatchRouter/TermWiz) |
+| [BootWiz](https://batchrouter.github.io/BootWiz/) | Write a bootable image to a USB drive or memory card and verify the result. | [Guide](https://batchrouter.github.io/DocWiz/bootwiz/) · [GitHub](https://github.com/BatchRouter/BootWiz) |
+| [TaskWiz](https://batchrouter.github.io/TaskWiz/) | See which programs use your processor, memory and disk. | [Guide](https://batchrouter.github.io/DocWiz/taskwiz/) · [GitHub](https://github.com/BatchRouter/TaskWiz) |
+| [BenchWiz](https://batchrouter.github.io/BenchWiz/) | Run 27 tests to measure CPU, graphics, memory and storage performance. | [Guide](https://batchrouter.github.io/DocWiz/benchwiz/) · [GitHub](https://github.com/BatchRouter/BenchWiz) |
+| [TermWiz](https://batchrouter.github.io/TermWiz/) | Run PowerShell, WSL, Bash and other shells in tabs and split panes. | [Guide](https://batchrouter.github.io/DocWiz/termwiz/) · [Features](https://github.com/BatchRouter/TermWiz/blob/main/docs/features.md) · [GitHub](https://github.com/BatchRouter/TermWiz) |
 | [ApiWiz](https://batchrouter.github.io/ApiWiz/) | Send HTTP requests, read the responses and keep the calls you want to run again. | [Guide](https://batchrouter.github.io/DocWiz/apiwiz/) · [GitHub](https://github.com/BatchRouter/ApiWiz) |
 | [McpWiz](https://batchrouter.github.io/McpWiz/) | Let an AI assistant use the Wiz tools, with your permission. | [Guide](https://batchrouter.github.io/DocWiz/mcpwiz/) · [GitHub](https://github.com/BatchRouter/McpWiz) |
 | [ShellWiz](https://batchrouter.github.io/ShellWiz/) | Customize your Windows taskbar or try a Linux desktop session. | [Guide](https://batchrouter.github.io/DocWiz/shellwiz/) · [GitHub](https://github.com/BatchRouter/ShellWiz) |
 | [FileWiz](https://batchrouter.github.io/FileWiz/) | Open folders in tabs, preview files and stay on the keyboard. | [Guide](https://batchrouter.github.io/DocWiz/filewiz/) · [GitHub](https://github.com/BatchRouter/FileWiz) |
 | [KeyWiz](https://batchrouter.github.io/KeyWiz/) | Give the ShellWiz actions you use most a shortcut of their own. | [Guide](https://batchrouter.github.io/DocWiz/keywiz/) · [GitHub](https://github.com/BatchRouter/KeyWiz) |
-| [StartWiz](https://batchrouter.github.io/StartWiz/) | Choose several Wiz tools and install them in one go. | [Guide](https://batchrouter.github.io/DocWiz/startwiz/) · [GitHub](https://github.com/BatchRouter/StartWiz) |
-| [StoreWiz](https://batchrouter.github.io/StoreWiz/) | Find an app, install it with one click and keep it up to date. | [GitHub](https://github.com/BatchRouter/StoreWiz) |
+| [StartWiz](https://batchrouter.github.io/StartWiz/) | Install BootWiz and other Wiz tools together from the desktop or a terminal. | [Guide](https://batchrouter.github.io/DocWiz/startwiz/) · [GitHub](https://github.com/BatchRouter/StartWiz) |
+| [StoreWiz](https://batchrouter.github.io/StoreWiz/) | Browse the .ewz library, install an app and keep it up to date. | [Guide](https://batchrouter.github.io/DocWiz/storewiz/) · [GitHub](https://github.com/BatchRouter/StoreWiz) |
 | [ExeWiz](https://batchrouter.github.io/ExeWiz/) | Run, install and build apps packed in one .ewz file. | [Guide](https://batchrouter.github.io/DocWiz/exewiz/) · [GitHub](https://github.com/BatchRouter/ExeWiz) |
-| [DocWiz](https://batchrouter.github.io/DocWiz/) | Read the manuals for the Wiz tools, also without an internet connection. | [Guide](https://batchrouter.github.io/DocWiz/docwiz/) · [GitHub](https://github.com/BatchRouter/DocWiz) |
-| [DesignWiz](https://batchrouter.github.io/DesignWiz/) | Use the Wiz icons, colours and controls in your own pages and apps. For developers. | [Guide](https://batchrouter.github.io/DocWiz/designwiz/) · [GitHub](https://github.com/BatchRouter/DesignWiz) |
-| [CoreWiz](https://batchrouter.github.io/CoreWiz/) | Set up a computer for Wiz development and find the code the apps share. For developers. | [Guide](https://batchrouter.github.io/DocWiz/corewiz/) · [GitHub](https://github.com/BatchRouter/CoreWiz) |
+| [DocWiz](https://batchrouter.github.io/DocWiz/) | Browse 24 manuals online or download the complete set for offline use. | [Guide](https://batchrouter.github.io/DocWiz/docwiz/) · [GitHub](https://github.com/BatchRouter/DocWiz) |
+| [DesignWiz](https://batchrouter.github.io/DesignWiz/) | Build apps and websites with shared controls, colour palettes and 26 Wiz Sunset product icons. | [Guide](https://batchrouter.github.io/DocWiz/designwiz/) · [GitHub](https://github.com/BatchRouter/DesignWiz) |
+| [CoreWiz](https://batchrouter.github.io/CoreWiz/) | Set up a Wiz workspace and use the wiz-base Rust crate for file saves, settings and terminal output. | [Guide](https://batchrouter.github.io/DocWiz/corewiz/) · [GitHub](https://github.com/BatchRouter/CoreWiz) |
+
+Build and test Windows, macOS and Linux packages with [BuildWiz 1.8.0](https://github.com/BatchRouter/BuildWiz/releases/tag/v1.8.0).
 
 ## Install the Wiz tools
 
@@ -52,7 +55,7 @@ Open [StartWiz .ewz](https://github.com/BatchRouter/StartWiz/releases/latest/dow
 
 For offline installation, expand **Offline packages** on the app’s card. Choose the file for your operating system and processor. **All packages** opens the release for additional formats. Before transferring the file, compare its SHA-256 hash with the entry for that filename in the same release’s checksums. The [StartWiz verification guide](https://batchrouter.github.io/StartWiz/#verify) includes commands for Windows, Linux and macOS.
 
-FileWiz and KeyWiz are Windows 11 previews for x64 and ARM64. ShellWiz is available for Windows 11 and Linux on x64. The StartWiz picker and StoreWiz need a connection to fetch additional apps.
+The FileWiz, KeyWiz and ShellWiz previews run on Windows 11 and Linux on x64. FileWiz and KeyWiz also support Windows 11 on ARM64. The StartWiz picker and StoreWiz need a connection to fetch additional apps.
 
 ## Search and sitemap files
 

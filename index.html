@@ -52,7 +52,7 @@
       },
       "mainEntity": {
         "@type": "ItemList",
-        "numberOfItems": 23,
+        "numberOfItems": 24,
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -111,84 +111,90 @@
           {
             "@type": "ListItem",
             "position": 10,
+            "name": "BootWiz",
+            "url": "https://batchrouter.github.io/BootWiz/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
             "name": "TaskWiz",
             "url": "https://batchrouter.github.io/TaskWiz/"
           },
           {
             "@type": "ListItem",
-            "position": 11,
+            "position": 12,
             "name": "BenchWiz",
             "url": "https://batchrouter.github.io/BenchWiz/"
           },
           {
             "@type": "ListItem",
-            "position": 12,
+            "position": 13,
             "name": "TermWiz",
             "url": "https://batchrouter.github.io/TermWiz/"
           },
           {
             "@type": "ListItem",
-            "position": 13,
+            "position": 14,
             "name": "ApiWiz",
             "url": "https://batchrouter.github.io/ApiWiz/"
           },
           {
             "@type": "ListItem",
-            "position": 14,
+            "position": 15,
             "name": "McpWiz",
             "url": "https://batchrouter.github.io/McpWiz/"
           },
           {
             "@type": "ListItem",
-            "position": 15,
+            "position": 16,
             "name": "ShellWiz",
             "url": "https://batchrouter.github.io/ShellWiz/"
           },
           {
             "@type": "ListItem",
-            "position": 16,
+            "position": 17,
             "name": "FileWiz",
             "url": "https://batchrouter.github.io/FileWiz/"
           },
           {
             "@type": "ListItem",
-            "position": 17,
+            "position": 18,
             "name": "KeyWiz",
             "url": "https://batchrouter.github.io/KeyWiz/"
           },
           {
             "@type": "ListItem",
-            "position": 18,
+            "position": 19,
             "name": "StartWiz",
             "url": "https://batchrouter.github.io/StartWiz/"
           },
           {
             "@type": "ListItem",
-            "position": 19,
+            "position": 20,
             "name": "StoreWiz",
             "url": "https://batchrouter.github.io/StoreWiz/"
           },
           {
             "@type": "ListItem",
-            "position": 20,
+            "position": 21,
             "name": "ExeWiz",
             "url": "https://batchrouter.github.io/ExeWiz/"
           },
           {
             "@type": "ListItem",
-            "position": 21,
+            "position": 22,
             "name": "DocWiz",
             "url": "https://batchrouter.github.io/DocWiz/"
           },
           {
             "@type": "ListItem",
-            "position": 22,
+            "position": 23,
             "name": "DesignWiz",
             "url": "https://batchrouter.github.io/DesignWiz/"
           },
           {
             "@type": "ListItem",
-            "position": 23,
+            "position": 24,
             "name": "CoreWiz",
             "url": "https://batchrouter.github.io/CoreWiz/"
           }
@@ -244,7 +250,7 @@
           <ul role="list">
             <li><a href="#find">Find files or search their contents <span class="task-arrow" aria-hidden="true">↓</span></a></li>
             <li><a href="#protect">Copy, sort, archive or check files <span class="task-arrow" aria-hidden="true">↓</span></a></li>
-            <li><a href="#storage">See what fills a drive or uses your memory <span class="task-arrow" aria-hidden="true">↓</span></a></li>
+            <li><a href="#storage">Inspect a disk or create a bootable USB drive <span class="task-arrow" aria-hidden="true">↓</span></a></li>
             <li><a href="#desktop">Explore desktop previews <span class="task-arrow" aria-hidden="true">↓</span></a></li>
             <li><a href="#integrate">Test an API or connect an MCP client <span class="task-arrow" aria-hidden="true">↓</span></a></li>
           </ul>
@@ -353,7 +359,7 @@
           <li>
             <h3><a href="/SortWiz/"><img src="./assets/sortwiz.svg" width="36" height="36" alt="">SortWiz</a></h3>
             <p>Sort a folder full of files into folders by what is in them.</p>
-            <p class="more"><a href="https://github.com/BatchRouter/SortWiz/releases/latest/download/SortWiz-Setup.ewz" aria-label="Download SortWiz setup (.ewz)">Setup .ewz</a> <a href="https://github.com/BatchRouter/SortWiz" aria-label="Source for SortWiz">Source</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/SortWiz/releases/latest/download/SortWiz-Setup.ewz" aria-label="Download SortWiz setup (.ewz)">Setup .ewz</a> <a href="/DocWiz/sortwiz/" aria-label="SortWiz guide">Guide</a> <a href="https://github.com/BatchRouter/SortWiz" aria-label="Source for SortWiz">Source</a></p>
             <details class="packages">
               <summary aria-label="Offline packages for SortWiz">Offline packages</summary>
               <a href="https://github.com/BatchRouter/SortWiz/releases/latest/download/sortwiz-windows-x64-setup.exe">Windows x64 EXE</a>
@@ -368,7 +374,7 @@
         </ul>
       </section>
       <section class="group" id="storage" aria-labelledby="storage-title">
-        <h2 id="storage-title">See your storage and what is running</h2>
+        <h2 id="storage-title">Manage drives and check system performance</h2>
         <ul class="cards" role="list">
           <li>
             <h3><a href="/SpaceWiz/"><img src="./assets/spacewiz.svg" width="36" height="36" alt="">SpaceWiz</a></h3>
@@ -388,17 +394,37 @@
           <li>
             <h3><a href="/DiskWiz/"><img src="./assets/diskwiz.svg" width="36" height="36" alt="">DiskWiz</a></h3>
             <p>See your disks and partitions, plan changes and make new disk images.</p>
-            <p class="more"><a href="/DiskWiz/#install" aria-label="Install DiskWiz">Install</a> <a href="/DocWiz/diskwiz/" aria-label="DiskWiz guide">Guide</a> <a href="https://github.com/BatchRouter/DiskWiz" aria-label="Source for DiskWiz">Source</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/DiskWiz/releases/latest/download/DiskWiz-Setup.ewz" aria-label="Download DiskWiz setup (.ewz)">Setup .ewz</a> <a href="/DocWiz/diskwiz/" aria-label="DiskWiz guide">Guide</a> <a href="https://github.com/BatchRouter/DiskWiz" aria-label="Source for DiskWiz">Source</a></p>
             <details class="packages">
               <summary aria-label="Offline packages for DiskWiz">Offline packages</summary>
-              <a href="https://github.com/BatchRouter/DiskWiz/releases/latest">Windows, macOS and Linux archives</a>
+              <a href="https://github.com/BatchRouter/DiskWiz/releases/latest/download/diskwiz-windows-x64-setup.exe">Windows x64 EXE</a>
+              <a href="https://github.com/BatchRouter/DiskWiz/releases/latest/download/diskwiz-linux-x64.deb">Linux x64 DEB</a>
+              <a href="https://github.com/BatchRouter/DiskWiz/releases/latest/download/diskwiz-windows-arm64-setup.exe">Windows ARM64 EXE</a>
+              <a href="https://github.com/BatchRouter/DiskWiz/releases/latest/download/diskwiz-linux-arm64.deb">Linux ARM64 DEB</a>
+              <a href="https://github.com/BatchRouter/DiskWiz/releases/latest/download/diskwiz-macos-universal.dmg">macOS universal DMG</a>
+              <a href="https://github.com/BatchRouter/DiskWiz/releases/latest">All packages</a>
               <a href="https://github.com/BatchRouter/DiskWiz/releases/latest/download/SHA256SUMS">SHA-256 checksums</a>
+            </details>
+          </li>
+          <li>
+            <h3><a href="/BootWiz/"><img src="./assets/bootwiz.svg" width="36" height="36" alt="">BootWiz</a></h3>
+            <p>Write a bootable image to a USB drive or memory card and verify the result.</p>
+            <p class="more"><a href="https://github.com/BatchRouter/BootWiz/releases/latest/download/BootWiz-Setup.ewz" aria-label="Download BootWiz setup (.ewz)">Setup .ewz</a> <a href="/DocWiz/bootwiz/" aria-label="BootWiz guide">Guide</a> <a href="https://github.com/BatchRouter/BootWiz" aria-label="Source for BootWiz">Source</a></p>
+            <details class="packages">
+              <summary aria-label="Offline packages for BootWiz">Offline packages</summary>
+              <a href="https://github.com/BatchRouter/BootWiz/releases/latest/download/bootwiz-windows-x64-setup.exe">Windows x64 EXE</a>
+              <a href="https://github.com/BatchRouter/BootWiz/releases/latest/download/bootwiz-linux-x64.deb">Linux x64 DEB</a>
+              <a href="https://github.com/BatchRouter/BootWiz/releases/latest/download/bootwiz-windows-arm64-setup.exe">Windows ARM64 EXE</a>
+              <a href="https://github.com/BatchRouter/BootWiz/releases/latest/download/bootwiz-linux-arm64.deb">Linux ARM64 DEB</a>
+              <a href="https://github.com/BatchRouter/BootWiz/releases/latest/download/bootwiz-macos-universal.dmg">macOS universal DMG</a>
+              <a href="https://github.com/BatchRouter/BootWiz/releases/latest">All packages</a>
+              <a href="https://github.com/BatchRouter/BootWiz/releases/latest/download/SHA256SUMS">SHA-256 checksums</a>
             </details>
           </li>
           <li>
             <h3><a href="/TaskWiz/"><img src="./assets/taskwiz.svg" width="36" height="36" alt="">TaskWiz</a></h3>
             <p>See which programs use your processor, memory and disk.</p>
-            <p class="more"><a href="https://github.com/BatchRouter/TaskWiz/releases/latest/download/TaskWiz-Setup.ewz" aria-label="Download TaskWiz setup (.ewz)">Setup .ewz</a> <a href="https://github.com/BatchRouter/TaskWiz" aria-label="Source for TaskWiz">Source</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/TaskWiz/releases/latest/download/TaskWiz-Setup.ewz" aria-label="Download TaskWiz setup (.ewz)">Setup .ewz</a> <a href="/DocWiz/taskwiz/" aria-label="TaskWiz guide">Guide</a> <a href="https://github.com/BatchRouter/TaskWiz" aria-label="Source for TaskWiz">Source</a></p>
             <details class="packages">
               <summary aria-label="Offline packages for TaskWiz">Offline packages</summary>
               <a href="https://github.com/BatchRouter/TaskWiz/releases/latest/download/taskwiz-windows-x64-setup.exe">Windows x64 EXE</a>
@@ -412,7 +438,7 @@
           </li>
           <li>
             <h3><a href="/BenchWiz/"><img src="./assets/benchwiz.svg" width="36" height="36" alt="">BenchWiz</a></h3>
-            <p>Measure how long commands take and how fast a disk is.</p>
+            <p>Run 27 tests to measure CPU, graphics, memory and storage performance.</p>
             <p class="more"><a href="https://github.com/BatchRouter/BenchWiz/releases/latest/download/BenchWiz-Setup.ewz" aria-label="Download BenchWiz setup (.ewz)">Setup .ewz</a> <a href="/DocWiz/benchwiz/" aria-label="BenchWiz guide">Guide</a> <a href="https://github.com/BatchRouter/BenchWiz" aria-label="Source for BenchWiz">Source</a></p>
             <details class="packages">
               <summary aria-label="Offline packages for BenchWiz">Offline packages</summary>
@@ -433,7 +459,7 @@
           <li>
             <h3><a href="/TermWiz/"><img src="./assets/termwiz.svg" width="36" height="36" alt="">TermWiz</a></h3>
             <p>Run PowerShell, WSL, Bash and other shells in tabs and split panes.</p>
-            <p class="more"><a href="https://github.com/BatchRouter/TermWiz/releases/latest/download/TermWiz-Setup.ewz" aria-label="Download TermWiz setup (.ewz)">Setup .ewz</a> <a href="https://github.com/BatchRouter/TermWiz/blob/main/docs/features.md" aria-label="TermWiz features">Features</a> <a href="https://github.com/BatchRouter/TermWiz" aria-label="Source for TermWiz">Source</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/TermWiz/releases/latest/download/TermWiz-Setup.ewz" aria-label="Download TermWiz setup (.ewz)">Setup .ewz</a> <a href="https://github.com/BatchRouter/TermWiz/blob/main/docs/features.md" aria-label="TermWiz features">Features</a> <a href="/DocWiz/termwiz/" aria-label="TermWiz guide">Guide</a> <a href="https://github.com/BatchRouter/TermWiz" aria-label="Source for TermWiz">Source</a></p>
             <details class="packages">
               <summary aria-label="Offline packages for TermWiz">Offline packages</summary>
               <a href="https://github.com/BatchRouter/TermWiz/releases/latest/download/termwiz-windows-x64.zip">Windows x64 ZIP</a>
@@ -478,43 +504,54 @@
       </section>
       <section class="group" id="desktop" aria-labelledby="desktop-title">
         <h2 id="desktop-title">Desktop previews</h2>
-        <p class="lead">FileWiz and KeyWiz support Windows 11 on x64 and ARM64. ShellWiz supports Windows 11 and Linux on x64.</p>
+        <p class="lead">All three previews run on Windows 11 and Linux on x64. FileWiz and KeyWiz also support Windows 11 on ARM64.</p>
         <ul class="cards" role="list">
           <li>
             <h3><a href="/ShellWiz/"><img src="./assets/shellwiz.svg" width="36" height="36" alt="">ShellWiz</a></h3>
             <p>Customize your Windows taskbar or try a Linux desktop session.</p>
-            <p class="more"><a href="https://github.com/BatchRouter/ShellWiz/releases/download/v0.1.17/ShellWiz-Setup.ewz" aria-label="Download ShellWiz setup (.ewz)">Setup .ewz</a> <a href="/DocWiz/shellwiz/" aria-label="ShellWiz guide">Guide</a> <a href="https://github.com/BatchRouter/ShellWiz" aria-label="Source for ShellWiz">Source</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/ShellWiz/releases/download/v0.1.18/ShellWiz-Setup.ewz" aria-label="Download ShellWiz setup (.ewz)">Setup .ewz</a> <a href="/DocWiz/shellwiz/" aria-label="ShellWiz guide">Guide</a> <a href="https://github.com/BatchRouter/ShellWiz" aria-label="Source for ShellWiz">Source</a></p>
             <details class="packages">
               <summary aria-label="Offline packages for ShellWiz">Offline packages</summary>
-              <a href="https://github.com/BatchRouter/ShellWiz/releases/download/v0.1.17/ShellWiz-windows-x64.zip">Windows x64 ZIP</a>
-              <a href="https://github.com/BatchRouter/ShellWiz/releases/download/v0.1.17/shellwiz-linux-x64.deb">Linux x64 DEB</a>
-              <a href="https://github.com/BatchRouter/ShellWiz/releases/download/v0.1.17/shellwiz-linux-x64.rpm">Linux x64 RPM</a>
-              <a href="https://github.com/BatchRouter/ShellWiz/releases/tag/v0.1.17">All packages</a>
-              <a href="https://github.com/BatchRouter/ShellWiz/releases/download/v0.1.17/SHA256SUMS">SHA-256 checksums</a>
+              <a href="https://github.com/BatchRouter/ShellWiz/releases/download/v0.1.18/ShellWiz-windows-x64.zip">Windows x64 ZIP</a>
+              <a href="https://github.com/BatchRouter/ShellWiz/releases/download/v0.1.18/shellwiz-linux-x64.deb">Linux x64 DEB</a>
+              <a href="https://github.com/BatchRouter/ShellWiz/releases/download/v0.1.18/shellwiz-linux-x64.rpm">Linux x64 RPM</a>
+              <a href="https://github.com/BatchRouter/ShellWiz/releases/download/v0.1.18/shellwiz-linux-x64.pkg.tar.zst">Arch Linux x64 package</a>
+              <a href="https://github.com/BatchRouter/ShellWiz/releases/tag/v0.1.18">All packages</a>
+              <a href="https://github.com/BatchRouter/ShellWiz/releases/download/v0.1.18/SHA256SUMS">SHA-256 checksums</a>
             </details>
           </li>
           <li>
             <h3><a href="/FileWiz/"><img src="./assets/filewiz.svg" width="36" height="36" alt="">FileWiz</a></h3>
             <p>Open folders in tabs, preview files and stay on the keyboard.</p>
-            <p class="more"><a href="https://github.com/BatchRouter/FileWiz/releases/download/v0.2.0/FileWiz-Setup.ewz" aria-label="Download FileWiz setup (.ewz)">Setup .ewz</a> <a href="/DocWiz/filewiz/" aria-label="FileWiz guide">Guide</a> <a href="https://github.com/BatchRouter/FileWiz" aria-label="Source for FileWiz">Source</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/FileWiz/releases/download/v0.2.2/FileWiz-Setup.ewz" aria-label="Download FileWiz setup (.ewz)">Setup .ewz</a> <a href="/DocWiz/filewiz/" aria-label="FileWiz guide">Guide</a> <a href="https://github.com/BatchRouter/FileWiz" aria-label="Source for FileWiz">Source</a></p>
             <details class="packages">
               <summary aria-label="Offline packages for FileWiz">Offline packages</summary>
-              <a href="https://github.com/BatchRouter/FileWiz/releases/download/v0.2.0/FileWiz-windows-x64.zip">Windows x64 ZIP</a>
-              <a href="https://github.com/BatchRouter/FileWiz/releases/download/v0.2.0/FileWiz-windows-arm64.zip">Windows ARM64 ZIP</a>
-              <a href="https://github.com/BatchRouter/FileWiz/releases/tag/v0.2.0">All packages</a>
-              <a href="https://github.com/BatchRouter/FileWiz/releases/download/v0.2.0/SHA256SUMS">SHA-256 checksums</a>
+              <a href="https://github.com/BatchRouter/FileWiz/releases/download/v0.2.2/filewiz-windows-x64-setup.exe">Windows x64 EXE</a>
+              <a href="https://github.com/BatchRouter/FileWiz/releases/download/v0.2.2/FileWiz-windows-x64.zip">Windows x64 ZIP</a>
+              <a href="https://github.com/BatchRouter/FileWiz/releases/download/v0.2.2/filewiz-windows-arm64-setup.exe">Windows ARM64 EXE</a>
+              <a href="https://github.com/BatchRouter/FileWiz/releases/download/v0.2.2/FileWiz-windows-arm64.zip">Windows ARM64 ZIP</a>
+              <a href="https://github.com/BatchRouter/FileWiz/releases/download/v0.2.2/filewiz-linux-x64.deb">Linux x64 DEB</a>
+              <a href="https://github.com/BatchRouter/FileWiz/releases/download/v0.2.2/filewiz-linux-x64.rpm">Linux x64 RPM</a>
+              <a href="https://github.com/BatchRouter/FileWiz/releases/download/v0.2.2/filewiz-linux-x64.AppImage">Linux x64 AppImage</a>
+              <a href="https://github.com/BatchRouter/FileWiz/releases/tag/v0.2.2">All packages</a>
+              <a href="https://github.com/BatchRouter/FileWiz/releases/download/v0.2.2/SHA256SUMS">SHA-256 checksums</a>
             </details>
           </li>
           <li>
             <h3><a href="/KeyWiz/"><img src="./assets/keywiz.svg" width="36" height="36" alt="">KeyWiz</a></h3>
             <p>Give the ShellWiz actions you use most a shortcut of their own.</p>
-            <p class="more"><a href="https://github.com/BatchRouter/KeyWiz/releases/download/v0.2.0/KeyWiz-Setup.ewz" aria-label="Download KeyWiz setup (.ewz)">Setup .ewz</a> <a href="/DocWiz/keywiz/" aria-label="KeyWiz guide">Guide</a> <a href="https://github.com/BatchRouter/KeyWiz" aria-label="Source for KeyWiz">Source</a></p>
+            <p class="more"><a href="https://github.com/BatchRouter/KeyWiz/releases/download/v0.2.2/KeyWiz-Setup.ewz" aria-label="Download KeyWiz setup (.ewz)">Setup .ewz</a> <a href="/DocWiz/keywiz/" aria-label="KeyWiz guide">Guide</a> <a href="https://github.com/BatchRouter/KeyWiz" aria-label="Source for KeyWiz">Source</a></p>
             <details class="packages">
               <summary aria-label="Offline packages for KeyWiz">Offline packages</summary>
-              <a href="https://github.com/BatchRouter/KeyWiz/releases/download/v0.2.0/KeyWiz-windows-x64.zip">Windows x64 ZIP</a>
-              <a href="https://github.com/BatchRouter/KeyWiz/releases/download/v0.2.0/KeyWiz-windows-arm64.zip">Windows ARM64 ZIP</a>
-              <a href="https://github.com/BatchRouter/KeyWiz/releases/tag/v0.2.0">All packages</a>
-              <a href="https://github.com/BatchRouter/KeyWiz/releases/download/v0.2.0/SHA256SUMS">SHA-256 checksums</a>
+              <a href="https://github.com/BatchRouter/KeyWiz/releases/download/v0.2.2/keywiz-windows-x64-setup.exe">Windows x64 EXE</a>
+              <a href="https://github.com/BatchRouter/KeyWiz/releases/download/v0.2.2/KeyWiz-windows-x64.zip">Windows x64 ZIP</a>
+              <a href="https://github.com/BatchRouter/KeyWiz/releases/download/v0.2.2/keywiz-windows-arm64-setup.exe">Windows ARM64 EXE</a>
+              <a href="https://github.com/BatchRouter/KeyWiz/releases/download/v0.2.2/KeyWiz-windows-arm64.zip">Windows ARM64 ZIP</a>
+              <a href="https://github.com/BatchRouter/KeyWiz/releases/download/v0.2.2/keywiz-linux-x64.deb">Linux x64 DEB</a>
+              <a href="https://github.com/BatchRouter/KeyWiz/releases/download/v0.2.2/keywiz-linux-x64.rpm">Linux x64 RPM</a>
+              <a href="https://github.com/BatchRouter/KeyWiz/releases/download/v0.2.2/keywiz-linux-x64.AppImage">Linux x64 AppImage</a>
+              <a href="https://github.com/BatchRouter/KeyWiz/releases/tag/v0.2.2">All packages</a>
+              <a href="https://github.com/BatchRouter/KeyWiz/releases/download/v0.2.2/SHA256SUMS">SHA-256 checksums</a>
             </details>
           </li>
         </ul>
@@ -524,7 +561,7 @@
         <ul class="cards" role="list">
           <li>
             <h3><a href="/StartWiz/"><img src="./assets/startwiz.svg" width="36" height="36" alt="">StartWiz</a></h3>
-            <p>Choose several Wiz tools and install them in one go.</p>
+            <p>Install BootWiz and other Wiz tools together from the desktop or a terminal.</p>
             <p class="more"><a href="https://github.com/BatchRouter/StartWiz/releases/latest/download/StartWiz-Setup.ewz" aria-label="Download StartWiz setup (.ewz)">Setup .ewz</a> <a href="/DocWiz/startwiz/" aria-label="StartWiz guide">Guide</a> <a href="https://github.com/BatchRouter/StartWiz" aria-label="Source for StartWiz">Source</a></p>
             <details class="packages">
               <summary aria-label="Native picker for StartWiz">Native picker</summary>
@@ -540,8 +577,8 @@
           </li>
           <li>
             <h3><a href="/StoreWiz/"><img src="./assets/storewiz.svg" width="36" height="36" alt="">StoreWiz</a></h3>
-            <p>Find an app, install it with one click and keep it up to date.</p>
-            <p class="more"><a href="https://github.com/BatchRouter/StoreWiz/releases/latest/download/StoreWiz-Setup.ewz" aria-label="Download StoreWiz setup (.ewz)">Setup .ewz</a> <a href="https://github.com/BatchRouter/StoreWiz" aria-label="Source for StoreWiz">Source</a></p>
+            <p>Browse the .ewz library, install an app and keep it up to date.</p>
+            <p class="more"><a href="https://github.com/BatchRouter/StoreWiz/releases/latest/download/StoreWiz-Setup.ewz" aria-label="Download StoreWiz setup (.ewz)">Setup .ewz</a> <a href="/DocWiz/storewiz/" aria-label="StoreWiz guide">Guide</a> <a href="https://github.com/BatchRouter/StoreWiz" aria-label="Source for StoreWiz">Source</a></p>
             <details class="packages">
               <summary aria-label="Offline packages for StoreWiz">Offline packages</summary>
               <a href="https://github.com/BatchRouter/StoreWiz/releases/latest/download/storewiz-windows-x64-setup.exe">Windows x64 EXE</a>
@@ -565,35 +602,41 @@
           </li>
           <li>
             <h3><a href="/DocWiz/"><img src="./assets/docwiz.svg" width="36" height="36" alt="">DocWiz</a></h3>
-            <p>Read the manuals for the Wiz tools, also without an internet connection.</p>
-            <p class="more"><a href="/DocWiz/docwiz/" aria-label="DocWiz guide">Guide</a> <a href="https://github.com/BatchRouter/DocWiz" aria-label="Source for DocWiz">Source</a></p>
+            <p>Browse 24 manuals online or download the complete set for offline use.</p>
+            <p class="more"><a href="https://github.com/BatchRouter/DocWiz/releases/download/v0.2.2/DocWiz-Setup.ewz" aria-label="Download DocWiz setup (.ewz)">Setup .ewz</a> <a href="/DocWiz/docwiz/" aria-label="DocWiz guide">Guide</a> <a href="https://github.com/BatchRouter/DocWiz" aria-label="Source for DocWiz">Source</a></p>
             <details class="packages">
               <summary aria-label="Offline manuals for DocWiz">Offline manuals</summary>
-              <a href="https://github.com/BatchRouter/DocWiz/releases/latest">Manuals ZIP</a>
-              <a href="https://github.com/BatchRouter/DocWiz/releases/latest/download/SHA256SUMS">SHA-256 checksums</a>
+              <a href="https://github.com/BatchRouter/DocWiz/releases/download/v0.2.2/docwiz-v0.2.2.zip">Manuals ZIP</a>
+              <a href="https://github.com/BatchRouter/DocWiz/releases/tag/v0.2.2">All packages</a>
+              <a href="https://github.com/BatchRouter/DocWiz/releases/download/v0.2.2/SHA256SUMS">SHA-256 checksums</a>
             </details>
           </li>
           <li>
             <h3><a href="/DesignWiz/"><img src="./assets/designwiz.svg" width="36" height="36" alt="">DesignWiz</a></h3>
-            <p>Use the Wiz icons, colours and controls in your own pages and apps. For developers.</p>
-            <p class="more"><a href="https://github.com/BatchRouter/DesignWiz/releases/latest/download/DesignWiz-Setup.ewz" aria-label="Download DesignWiz setup (.ewz)">Setup .ewz</a> <a href="/DocWiz/designwiz/" aria-label="DesignWiz guide">Guide</a> <a href="https://github.com/BatchRouter/DesignWiz" aria-label="Source for DesignWiz">Source</a></p>
+            <p>Build apps and websites with shared controls, colour palettes and 26 Wiz Sunset product icons.</p>
+            <p class="more"><a href="https://github.com/BatchRouter/DesignWiz/releases/download/v0.8.0/DesignWiz-Setup.ewz" aria-label="Download DesignWiz setup (.ewz)">Setup .ewz</a> <a href="/DocWiz/designwiz/" aria-label="DesignWiz guide">Guide</a> <a href="https://github.com/BatchRouter/DesignWiz" aria-label="Source for DesignWiz">Source</a></p>
             <details class="packages">
               <summary aria-label="Offline gallery for DesignWiz">Offline gallery</summary>
-              <a href="https://github.com/BatchRouter/DesignWiz/releases/latest">Gallery ZIP and design assets</a>
-              <a href="https://github.com/BatchRouter/DesignWiz/releases/latest/download/SHA256SUMS">SHA-256 checksums</a>
+              <a href="https://github.com/BatchRouter/DesignWiz/releases/download/v0.8.0/DesignWiz-gallery-0.8.0.zip">Gallery ZIP</a>
+              <a href="https://github.com/BatchRouter/DesignWiz/releases/download/v0.8.0/Wiz-Sunset-0.8.0.zip">Wiz Sunset icons</a>
+              <a href="https://github.com/BatchRouter/DesignWiz/releases/download/v0.8.0/batchrouter-designwiz-0.8.0.tgz">CSS and icons for npm</a>
+              <a href="https://github.com/BatchRouter/DesignWiz/releases/tag/v0.8.0">All packages</a>
+              <a href="https://github.com/BatchRouter/DesignWiz/releases/download/v0.8.0/SHA256SUMS">SHA-256 checksums</a>
             </details>
           </li>
           <li>
             <h3><a href="/CoreWiz/"><img src="./assets/corewiz.svg" width="36" height="36" alt="">CoreWiz</a></h3>
-            <p>Set up a computer for Wiz development and find the code the apps share. For developers.</p>
-            <p class="more"><a href="/DocWiz/corewiz/" aria-label="CoreWiz guide">Guide</a> <a href="https://github.com/BatchRouter/CoreWiz" aria-label="Source for CoreWiz">Source</a></p>
+            <p>Set up a Wiz workspace and use <code>wiz-base</code> for file saves, settings and terminal output.</p>
+            <p class="more"><a href="https://github.com/BatchRouter/CoreWiz/releases/download/v0.4.0/CoreWiz-Setup.ewz" aria-label="Download CoreWiz setup (.ewz)">Setup .ewz</a> <a href="/DocWiz/corewiz/" aria-label="CoreWiz guide">Guide</a> <a href="https://github.com/BatchRouter/CoreWiz" aria-label="Source for CoreWiz">Source</a></p>
             <details class="packages">
-              <summary aria-label="Download crates for CoreWiz">Download crates</summary>
-              <a href="https://github.com/BatchRouter/CoreWiz/releases/latest">Rust crates</a>
-              <a href="https://github.com/BatchRouter/CoreWiz/releases/latest/download/SHA256SUMS">SHA-256 checksums</a>
+              <summary aria-label="Source package for CoreWiz">Source package</summary>
+              <a href="https://github.com/BatchRouter/CoreWiz/releases/download/v0.4.0/wiz-mounts-0.4.0.crate">wiz-mounts 0.4.0 source</a>
+              <a href="https://github.com/BatchRouter/CoreWiz/releases/tag/v0.4.0">All packages</a>
+              <a href="https://github.com/BatchRouter/CoreWiz/releases/download/v0.4.0/SHA256SUMS">SHA-256 checksums</a>
             </details>
           </li>
         </ul>
+        <p class="lead">Build and test Windows, macOS and Linux packages with <a href="https://github.com/BatchRouter/BuildWiz/releases/tag/v1.8.0">BuildWiz 1.8.0</a>.</p>
       </section>
     </div>
   </main>
@@ -614,6 +657,7 @@
             <li><a href="https://batchrouter.github.io/McpWiz/">McpWiz</a></li>
             <li><a href="https://batchrouter.github.io/CoreWiz/">CoreWiz</a></li>
             <li><a href="https://batchrouter.github.io/DiskWiz/">DiskWiz</a></li>
+            <li><a href="https://batchrouter.github.io/BootWiz/">BootWiz</a></li>
             <li><a href="https://batchrouter.github.io/ApiWiz/">ApiWiz</a></li>
             <li><a href="https://batchrouter.github.io/GrepWiz/">GrepWiz</a></li>
             <li><a href="https://batchrouter.github.io/HashWiz/">HashWiz</a></li>
