@@ -1,5 +1,5 @@
 name: Feature request
-description: Suggest an idea or improvement for Wiz directory
+description: Suggest an improvement to the BatchRouter homepage
 labels: ["enhancement"]
 body:
   - type: textarea
@@ -11,7 +11,7 @@ body:
   - type: textarea
     id: idea
     attributes:
-      label: What would you like Wiz directory to do?
+      label: What would you like to change on the homepage?
     validations:
       required: true
   - type: textarea
