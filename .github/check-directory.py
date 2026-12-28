@@ -91,6 +91,17 @@ def check():
         assert all(link.startswith(download + "/") and not link.endswith(".ewz") for link in native), slug
         if slug != "ExeWiz":
             assert native, f"Missing packages for {slug}"
+        if slug == "TermWiz":
+            for cpu in ("x64", "arm64"):
+                for suffix in ("-setup.exe", ".zip"):
+                    assert f"{download}/termwiz-windows-{cpu}{suffix}" in native
+                for suffix in ("deb", "rpm", "AppImage", "tar.gz"):
+                    assert f"{download}/termwiz-linux-{cpu}.{suffix}" in native
+            for suffix in ("dmg", "pkg"):
+                assert f"{download}/termwiz-macos-universal.{suffix}" in native
+        if slug == "StartWiz":
+            for cpu in ("x64", "arm64"):
+                assert f"{download}/startwiz-linux-{cpu}.AppImage" in native
         if slug in {"FileWiz", "KeyWiz", "ShellWiz"}:
             for extension in ("deb", "rpm"):
                 assert f"{download}/{slug.lower()}-linux-x64.{extension}" in native, slug
