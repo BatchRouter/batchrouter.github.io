@@ -1,23 +1,19 @@
-# Contributing to Wiz directory
+# Contributing to the BatchRouter homepage
 
 ## Report a problem or suggest an idea
 
-Check the [open issues](https://github.com/BatchRouter/batchrouter.github.io/issues) and use the **Bug report** or **Feature request** form. Include your version or URL, the relevant platform, and the behavior you expected. Follow [SECURITY.md](SECURITY.md) to report security issues privately.
+Check the [open issues](https://github.com/BatchRouter/batchrouter.github.io/issues) and use the bug report or feature request form. Include the affected URL, browser, operating system and expected behavior. Follow [SECURITY.md](SECURITY.md) to report security issues privately.
+
+Each project maintains its own website and issue tracker. For example, report problems with the Wiz installer in [StartWiz](https://github.com/BatchRouter/StartWiz/issues).
 
 ## Make a change
 
 1. Fork the repository and create a topic branch from `main`.
-2. Run the relevant checks below. Keep the changes focused and explain how you tested them.
-3. Open a pull request against `main` and link the related issue. A maintainer will review it.
+2. Edit [index.html](index.html), [404.html](404.html) or the relevant assets.
+3. Run `python3 .github/check-directory.py` from the repository root. The check covers the two card destinations, the error page link, local assets, canonical URL, sitemap, robots directives and IndexNow file.
+4. [Preview the site locally](README.md#preview-and-check-the-site). Test both cards by keyboard and pointer on narrow and wide layouts. Check that the error page leads back home.
+5. Open a pull request against `main`. Link the related issue and describe how you tested the change.
 
-The source for each product site lives in its own repository.
-
-## Check your changes
-
-From the repository root, run `python -m http.server 8000 --bind 127.0.0.1` and open [the local homepage](http://127.0.0.1:8000/). Verify the updated links in a browser. Keep the homepage, [sitemap](sitemap.xml) and [robots.txt](robots.txt) in sync when changing a product URL. GitHub Pages publishes the reviewed `main` branch.
-
-Run `python3 .github/check-directory.py` from the repository root to check the directory locally.
-
-For a bug in an installer or tool, use that project's issue tracker. The [directory README](README.md) has direct links to the product repositories.
+Keep the root sitemap limited to the homepage. Update the project sitemap links in [robots.txt](robots.txt) when a project site moves.
 
 Contributions are covered by the [project license](LICENSE). Please follow our [code of conduct](CODE_OF_CONDUCT.md).

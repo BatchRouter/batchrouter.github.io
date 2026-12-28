@@ -1,4 +1,4 @@
-name: Check Wiz directory
+name: Check BatchRouter homepage
 on:
   pull_request:
     branches: [main]
@@ -19,4 +19,3 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 .github/check-directory.py
-      - run: node --check assets/wiz-analytics.js
