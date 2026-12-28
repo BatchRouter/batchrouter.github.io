@@ -47,7 +47,7 @@ Open [the local homepage](http://127.0.0.1:8000/).
 | [DesignWiz](https://batchrouter.github.io/DesignWiz/) | Build apps and websites with shared controls, colour palettes and 26 Wiz Sunset product icons. | [Guide](https://batchrouter.github.io/DocWiz/designwiz/) · [GitHub](https://github.com/BatchRouter/DesignWiz) |
 | [CoreWiz](https://batchrouter.github.io/CoreWiz/) | Set up a Wiz workspace and use the wiz-base Rust crate for file saves, settings and terminal output. | [Guide](https://batchrouter.github.io/DocWiz/corewiz/) · [GitHub](https://github.com/BatchRouter/CoreWiz) |
 
-Build and test Windows, macOS and Linux packages with [BuildWiz 1.8.0](https://github.com/BatchRouter/BuildWiz/releases/tag/v1.8.0).
+Build and test Windows, macOS and Linux packages with [BuildWiz 1.8.1](https://github.com/BatchRouter/BuildWiz/releases/tag/v1.8.1).
 
 ## Install the Wiz tools
 
