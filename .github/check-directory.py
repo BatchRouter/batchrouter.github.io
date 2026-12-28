@@ -61,7 +61,7 @@ def check():
     # Pin previews and packages whose filenames include a version to their matching checksums.
     tags = {
         "ShellWiz": "v0.1.18", "FileWiz": "v0.2.2", "KeyWiz": "v0.2.2",
-        "CoreWiz": "v0.4.0", "DesignWiz": "v0.8.0", "DocWiz": "v0.2.2",
+        "CoreWiz": "v0.4.0", "DesignWiz": "v0.8.0", "DocWiz": "v0.2.3",
     }
     expected = {f"{releases}{name}/releases/download/{tag}/{name}-Setup.ewz" for name, tag in tags.items()}
     expected |= {f"{releases}{name}/releases/latest/download/{name}-Setup.ewz" for name in (
