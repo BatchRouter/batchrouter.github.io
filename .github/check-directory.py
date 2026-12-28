@@ -57,12 +57,15 @@ def check():
     page.feed((ROOT / "index.html").read_text(encoding="utf-8"))
     page.close()
     assert page.canonicals == [HOME], "Check the homepage canonical URL"
-    # Every app brings its own installer. DiskWiz has none before 0.2.1.
     releases = "https://github.com/BatchRouter/"
-    previews = {"ShellWiz": "v0.1.17", "FileWiz": "v0.2.0", "KeyWiz": "v0.2.0"}
-    expected = {f"{releases}{name}/releases/download/{tag}/{name}-Setup.ewz" for name, tag in previews.items()}
+    # Pin previews and packages whose filenames include a version to their matching checksums.
+    tags = {
+        "ShellWiz": "v0.1.18", "FileWiz": "v0.2.2", "KeyWiz": "v0.2.2",
+        "CoreWiz": "v0.4.0", "DesignWiz": "v0.8.0", "DocWiz": "v0.2.2",
+    }
+    expected = {f"{releases}{name}/releases/download/{tag}/{name}-Setup.ewz" for name, tag in tags.items()}
     expected |= {f"{releases}{name}/releases/latest/download/{name}-Setup.ewz" for name in (
-        "StartWiz", "StoreWiz", "ApiWiz", "BenchWiz", "CopyWiz", "DesignWiz", "GrepWiz", "HashWiz",
+        "StartWiz", "StoreWiz", "ApiWiz", "BenchWiz", "BootWiz", "CopyWiz", "DiskWiz", "GrepWiz", "HashWiz",
         "McpWiz", "SearchWiz", "SortWiz", "SpaceWiz", "TaskWiz", "TermWiz", "WatchWiz", "ZipWiz")}
     actual = {link for link in page.links if link.endswith(".ewz")}
     assert actual == expected, f"Check installer links: {actual ^ expected}"
@@ -79,20 +82,21 @@ def check():
         slug = entry["name"]
         # A release and its manifest must belong to this card, including previews.
         base = f"{releases}{slug}/releases/"
-        release = base + ("tag/" + previews[slug] if slug in previews else "latest")
-        download = release.replace("/tag/", "/download/") if slug in previews else release + "/download"
+        release = base + ("tag/" + tags[slug] if slug in tags else "latest")
+        download = release.replace("/tag/", "/download/") if slug in tags else release + "/download"
         manifest = "SHA256SUMS.txt" if slug == "SpaceWiz" else "SHA256SUMS"
         packages = page.packages[entry["url"]]
         assert release in packages and f"{download}/{manifest}" in packages, slug
         native = packages - {release, f"{download}/{manifest}"}
         assert all(link.startswith(download + "/") and not link.endswith(".ewz") for link in native), slug
-        if slug not in {"DiskWiz", "ExeWiz", "DocWiz", "DesignWiz", "CoreWiz"}:
-            assert native, f"Missing native packages for {slug}"
+        if slug != "ExeWiz":
+            assert native, f"Missing packages for {slug}"
+        if slug in {"FileWiz", "KeyWiz", "ShellWiz"}:
+            for extension in ("deb", "rpm"):
+                assert f"{download}/{slug.lower()}-linux-x64.{extension}" in native, slug
         assert entry["url"] == f"{HOME}{slug}/"
         guide = f"/DocWiz/{slug.lower()}/"
-        # DocWiz 0.2.2 brings these manuals. Link them when it is published.
-        waiting = slug in {"SortWiz", "StoreWiz", "TaskWiz", "TermWiz"}
-        assert (guide in page.links) != waiting, f"Check the guide link for {slug}"
+        assert guide in page.links, f"Check the guide link for {slug}"
     urls = {HOME, *page.products}
     assert len(urls) == len(entries) + 1, "Duplicate product URL"
     sitemap = ElementTree.parse(ROOT / "sitemap.xml")
