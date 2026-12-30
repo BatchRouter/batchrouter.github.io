@@ -74,7 +74,7 @@ def check_search_files():
     robots = (ROOT / "robots.txt").read_text(encoding="utf-8").splitlines()
     assert "User-agent: *" in robots and "Allow: /" in robots, "Check crawler access"
     listed = [line.partition(":")[2].strip() for line in robots if line.startswith("Sitemap:")]
-    for url in (HOME, CARDS["Wiz tools"]):
+    for url in (HOME, CARDS["Wiz tools"], HOME + "NoteWiz/", HOME + "ContextWiz/"):
         assert url + "sitemap.xml" in listed, f"Missing sitemap for {url}"
     assert len(set(listed)) == len(listed), "Duplicate sitemap in robots.txt"
     for url in listed:
