@@ -1,4 +1,5 @@
 """Check the BatchRouter homepage and its local dependencies offline."""
+import json
 import re
 from html.parser import HTMLParser
 from pathlib import Path
@@ -20,6 +21,9 @@ class Page(HTMLParser):
         self.canonicals = []
         self.assets = set()
         self.headings = []
+        self.structured_data = []
+        self.site_names = []
+        self.in_json = False
         self.in_heading = False
         self.feed((ROOT / filename).read_text(encoding="utf-8"))
         self.close()
@@ -37,14 +41,22 @@ class Page(HTMLParser):
             self.assets.add(values["href"])
         elif tag == "meta" and values.get("property") == "og:image":
             self.assets.add(values["content"])
+        elif tag == "meta" and values.get("property") == "og:site_name":
+            self.site_names.append(values["content"])
+        elif tag == "script" and values.get("type") == "application/ld+json":
+            self.in_json = True
         if "src" in values:
             self.assets.add(values["src"])
 
     def handle_endtag(self, tag):
+        if tag == "script":
+            self.in_json = False
         if tag in ("a", "h2"):
             self.in_heading = False
 
     def handle_data(self, data):
+        if self.in_json:
+            self.structured_data.append(json.loads(data))
         if self.in_heading and self.headings:
             self.headings[-1] += data
 
@@ -87,6 +99,13 @@ def check_search_files():
 def check():
     home = Page("index.html")
     assert home.canonicals == [HOME], "Check the homepage canonical URL"
+    assert home.site_names == ["BatchRouter"], "Check the Open Graph site name"
+    websites = [item for item in home.structured_data if item.get("@type") == "WebSite"]
+    assert len(websites) == 1, "Expected one WebSite entity on the homepage"
+    site = websites[0]
+    assert site.get("@context") == "https://schema.org", "Check the WebSite context"
+    assert site.get("name") == home.site_names[0], "Site names must agree"
+    assert site.get("url") == home.canonicals[0], "Use the homepage canonical for WebSite"
     assert len(home.links) == len(CARDS), "Expected two homepage cards"
     assert dict(zip(home.headings, home.links)) == CARDS, "Check card titles and destinations"
     missing = Page("404.html")
