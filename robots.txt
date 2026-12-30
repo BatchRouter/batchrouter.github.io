@@ -26,3 +26,5 @@ Sitemap: https://batchrouter.github.io/ExeWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/DocWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/DesignWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/CoreWiz/sitemap.xml
+Sitemap: https://batchrouter.github.io/ContextWiz/sitemap.xml
+Sitemap: https://batchrouter.github.io/NoteWiz/sitemap.xml
