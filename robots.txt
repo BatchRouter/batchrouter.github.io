@@ -28,3 +28,4 @@ Sitemap: https://batchrouter.github.io/DesignWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/CoreWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/ContextWiz/sitemap.xml
 Sitemap: https://batchrouter.github.io/NoteWiz/sitemap.xml
+Sitemap: https://batchrouter.github.io/MailWiz/sitemap.xml
